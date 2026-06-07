@@ -1,0 +1,465 @@
+file,category,size,orig_visible_rgb_colors,new_visible_rgb_colors,orig_visible_rgba_colors,new_visible_rgba_colors,selected_target,decision,mae_rgb,orig_mean_sat,new_mean_sat,sat_delta,orig_mean_val,new_mean_val,val_delta
+Emberwild THT (1.3.7)/Others/Asset Lists/New Labeled Assets Preview.png,preview,720x1120,24128,32,24128,32,32,gentle_pick,4.7392,0.0995,0.1005,0.001,0.1302,0.1281,-0.0021
+Emberwild THT (1.3.7)/Sprites/Enemies/Bosses/Davy Jones/Boss Sprite/Davy Jones.png,bosses,32x40,684,27,684,27,28,gentle_pick,3.9173,0.24,0.258,0.018,0.1498,0.145,-0.0048
+Emberwild THT (1.3.7)/Sprites/Enemies/Bosses/First Mate/Boss Sprite/Ghost Sailor.png,bosses,32x32,455,27,455,27,28,gentle_pick,6.4261,0.4668,0.4478,-0.019,0.3325,0.328,-0.0046
+Emberwild THT (1.3.7)/Sprites/Enemies/Bosses/Shared Boss Assets/Boss HP Bar/ Boss HP Bar 001.png,bosses,300x200,4677,27,4677,27,28,gentle_pick,4.6022,0.3316,0.331,-0.0006,0.2824,0.2801,-0.0023
+Emberwild THT (1.3.7)/Sprites/Enemies/Bosses/Shared Boss Assets/Boss HP Bar/Boss HP Bar 002.png,bosses,500x100,4811,27,4811,27,28,gentle_pick,4.4021,0.1704,0.1395,-0.0309,0.2202,0.2155,-0.0047
+Emberwild THT (1.3.7)/Sprites/Enemies/Flying Creatures/Angel.png,enemies,30x42,610,23,610,23,24,gentle_pick,3.4152,0.3091,0.3123,0.0032,0.2204,0.2175,-0.0029
+Emberwild THT (1.3.7)/Sprites/Enemies/Flying Creatures/Bat Demon 001/bat_demon_001_attack.png,enemies,64x54,549,23,549,23,24,gentle_pick,3.2792,0.4905,0.4683,-0.0222,0.1574,0.1544,-0.003
+Emberwild THT (1.3.7)/Sprites/Enemies/Flying Creatures/Bat Demon 001/bat_demon_001_idle.png,enemies,64x54,581,23,581,23,24,gentle_pick,3.3232,0.481,0.4627,-0.0183,0.1616,0.1584,-0.0032
+Emberwild THT (1.3.7)/Sprites/Enemies/Flying Creatures/Gargoyl.png,enemies,36x42,734,23,734,23,24,gentle_pick,2.9606,0.2143,0.2111,-0.0031,0.1667,0.1643,-0.0023
+Emberwild THT (1.3.7)/Sprites/Enemies/Flying Creatures/Ghost Flyer.png,enemies,24x32,434,31,434,31,32,gentle_pick,5.7154,0.4593,0.4598,0.0005,0.4851,0.4834,-0.0017
+Emberwild THT (1.3.7)/Sprites/Enemies/Ground Creatures/Golem Creatures/Emberwild THT UI - Golem Enemy 001 (32 x 32).png,enemies,32x32,531,27,531,27,28,gentle_pick,5.5357,0.3549,0.3728,0.0179,0.2822,0.2807,-0.0015
+Emberwild THT (1.3.7)/Sprites/Enemies/Ground Creatures/Golem Creatures/Golem 001.png,enemies,82x68,2241,23,2241,23,24,gentle_pick,4.4781,0.2271,0.1856,-0.0415,0.2235,0.2198,-0.0037
+Emberwild THT (1.3.7)/Sprites/Enemies/Ground Creatures/Holy Creatures/Knight 001.png,enemies,64x100,2627,31,2627,31,32,gentle_pick,5.6229,0.3957,0.3829,-0.0128,0.3294,0.3257,-0.0036
+Emberwild THT (1.3.7)/Sprites/Enemies/Ground Creatures/Insect Creatures/Spider 001.png,enemies,64x54,663,23,663,23,24,gentle_pick,4.6015,0.5425,0.5414,-0.001,0.468,0.466,-0.002
+Emberwild THT (1.3.7)/Sprites/Enemies/Ground Creatures/Mutant Creatures/Pigman 001.png,enemies,36x40,924,23,924,23,24,gentle_pick,3.7628,0.3015,0.2724,-0.0291,0.1856,0.183,-0.0026
+Emberwild THT (1.3.7)/Sprites/Enemies/Ground Creatures/Sea Creatures/Crab.png,enemies,32x32,413,23,413,23,24,gentle_pick,4.78,0.4234,0.4151,-0.0083,0.2578,0.2544,-0.0034
+Emberwild THT (1.3.7)/Sprites/Enemies/Ground Creatures/Sea Creatures/Mutant Crab 001.png,enemies,64x58,1641,31,1641,31,32,gentle_pick,5.3149,0.3831,0.3695,-0.0136,0.2524,0.2467,-0.0057
+Emberwild THT (1.3.7)/Sprites/Enemies/Ground Creatures/Sea Creatures/Sea Serpent 001.png,enemies,50x86,2304,31,2304,31,32,gentle_pick,5.7757,0.3284,0.2795,-0.0489,0.2398,0.2356,-0.0042
+Emberwild THT (1.3.7)/Sprites/Enemies/Ground Creatures/Space Creatures/Space Enemy 001.png,enemies,64x86,1457,23,1457,23,24,gentle_pick,5.6527,0.2552,0.2627,0.0075,0.1995,0.1977,-0.0018
+Emberwild THT (1.3.7)/Sprites/Enemies/Ground Creatures/Space Creatures/Space Enemy 002.png,enemies,64x78,1237,31,1237,31,32,best_score,3.9608,0.2963,0.3682,0.0718,0.1647,0.1629,-0.0018
+Emberwild THT (1.3.7)/Sprites/Enemies/Ground Creatures/Space Creatures/Space Enemy 003.png,enemies,64x60,946,23,946,23,24,gentle_pick,4.9412,0.3809,0.3448,-0.036,0.194,0.1907,-0.0033
+Emberwild THT (1.3.7)/Sprites/Enemies/Ground Creatures/Undead Creatures/Caster Enemy 001/caster_enemy_001_attack.png,enemies,56x64,664,39,664,39,40,best_score,3.0148,0.5385,0.6238,0.0853,0.1723,0.1704,-0.0018
+Emberwild THT (1.3.7)/Sprites/Enemies/Ground Creatures/Undead Creatures/Caster Enemy 001/caster_enemy_001_idle.png,enemies,56x64,536,23,536,23,24,gentle_pick,3.2339,0.5893,0.6117,0.0224,0.1731,0.1708,-0.0023
+Emberwild THT (1.3.7)/Sprites/Enemies/Ground Creatures/Undead Creatures/Ghost 002 (Flying).png,enemies,46x64,1265,23,1265,23,24,gentle_pick,5.8011,0.7455,0.6918,-0.0537,0.2582,0.2521,-0.0061
+Emberwild THT (1.3.7)/Sprites/Enemies/Ground Creatures/Undead Creatures/Mutant Undead 001.png,enemies,64x70,2288,39,2288,39,40,best_score,4.2401,0.3219,0.4145,0.0926,0.2192,0.2167,-0.0026
+Emberwild THT (1.3.7)/Sprites/Enemies/Ground Creatures/Undead Creatures/Undead 001.png,enemies,48x64,1367,23,1367,23,24,gentle_pick,4.528,0.504,0.497,-0.007,0.2375,0.2331,-0.0044
+Emberwild THT (1.3.7)/Sprites/Enemies/Ground Creatures/Undead Creatures/Undead 002.png,enemies,48x64,1459,23,1459,23,24,gentle_pick,5.3889,0.4536,0.3842,-0.0694,0.2279,0.2207,-0.0072
+Emberwild THT (1.3.7)/Sprites/Enemies/Ground Creatures/Undead Creatures/Undead Summoner 001.png,enemies,74x98,2327,27,2327,27,28,gentle_pick,5.6088,0.3205,0.2638,-0.0567,0.181,0.173,-0.008
+Emberwild THT (1.3.7)/Sprites/Enemies/Other Enemy Sprites/Angel.png,enemies,30x42,610,23,610,23,24,gentle_pick,3.4152,0.3091,0.3123,0.0032,0.2204,0.2175,-0.0029
+Emberwild THT (1.3.7)/Sprites/Enemies/Other Enemy Sprites/Davy Jones.png,enemies,32x40,684,23,684,23,24,gentle_pick,4.1112,0.24,0.2572,0.0172,0.1498,0.1446,-0.0052
+Emberwild THT (1.3.7)/Sprites/Enemies/Other Enemy Sprites/Gargoyl.png,enemies,36x42,734,23,734,23,24,gentle_pick,2.9606,0.2143,0.2111,-0.0031,0.1667,0.1643,-0.0023
+Emberwild THT (1.3.7)/Sprites/Enemies/Other Enemy Sprites/Ghost Sailor.png,enemies,32x32,455,31,455,31,32,gentle_pick,5.8125,0.4668,0.4469,-0.0199,0.3325,0.3282,-0.0044
+Emberwild THT (1.3.7)/Sprites/Enemies/Other Enemy Sprites/Pig.png,enemies,36x40,924,23,924,23,24,gentle_pick,3.7628,0.3015,0.2724,-0.0291,0.1856,0.183,-0.0026
+Emberwild THT (1.3.7)/Sprites/Items Equipment/Armor/Chest/EmberWild THT - Armor 009.png,armor,96x96,95,21,95,21,24,best_score,3.8709,0.3503,0.525,0.1747,0.1589,0.1576,-0.0013
+Emberwild THT (1.3.7)/Sprites/Items Equipment/Armor/Chest/Emberwild THT - Armor 001.png,armor,96x96,239,22,239,22,24,gentle_pick,2.4942,0.2248,0.2407,0.0159,0.1569,0.154,-0.0029
+Emberwild THT (1.3.7)/Sprites/Items Equipment/Armor/Chest/Emberwild THT - Armor 002.png,armor,96x96,16,16,16,16,16,kept_lowcolor,0.0,0.1365,0.1365,0.0,0.0812,0.0812,0.0
+Emberwild THT (1.3.7)/Sprites/Items Equipment/Armor/Chest/Emberwild THT - Armor 003.png,armor,96x96,153,20,153,20,24,gentle_pick,4.8074,0.2012,0.1812,-0.02,0.1135,0.1105,-0.003
+Emberwild THT (1.3.7)/Sprites/Items Equipment/Armor/Chest/Emberwild THT - Armor 004.png,armor,96x96,99,17,99,17,24,gentle_pick,2.1905,0.4586,0.442,-0.0166,0.1224,0.1192,-0.0032
+Emberwild THT (1.3.7)/Sprites/Items Equipment/Armor/Chest/Emberwild THT - Armor 005.png,armor,96x96,110,18,110,18,24,best_score,2.456,0.2659,0.4105,0.1446,0.1204,0.1183,-0.0022
+Emberwild THT (1.3.7)/Sprites/Items Equipment/Armor/Chest/Emberwild THT - Armor 006.png,armor,96x96,186,23,186,23,24,gentle_pick,3.5,0.1969,0.1938,-0.0032,0.4278,0.4261,-0.0017
+Emberwild THT (1.3.7)/Sprites/Items Equipment/Armor/Chest/Emberwild THT - Armor 007.png,armor,96x96,238,23,238,23,24,gentle_pick,5.4769,0.345,0.3479,0.0028,0.5214,0.5204,-0.0011
+Emberwild THT (1.3.7)/Sprites/Items Equipment/Armor/Chest/Emberwild THT - Armor 008.png,armor,96x96,188,35,188,35,36,best_score,3.8766,0.2641,0.3911,0.127,0.2119,0.2097,-0.0022
+Emberwild THT (1.3.7)/Sprites/Items Equipment/Armor/Chest/Emberwild THT - Armor 010.png,armor,96x96,304,31,304,31,32,gentle_pick,5.3199,0.3446,0.274,-0.0706,0.2264,0.2197,-0.0067
+Emberwild THT (1.3.7)/Sprites/Items Equipment/Armor/Chest/Emberwild THT - Armor 011.png,armor,96x96,283,27,283,27,28,gentle_pick,4.9101,0.3735,0.3573,-0.0163,0.6131,0.6108,-0.0023
+Emberwild THT (1.3.7)/Sprites/Items Equipment/Armor/Chest/Emberwild THT - Armor 012.png,armor,96x96,310,23,310,23,24,gentle_pick,4.3119,0.4653,0.4125,-0.0527,0.2441,0.2405,-0.0036
+Emberwild THT (1.3.7)/Sprites/Items Equipment/Armor/Chest/Emberwild THT - Armor 013.png,armor,96x96,214,31,214,31,32,gentle_pick,4.8934,0.5966,0.5783,-0.0183,0.324,0.3161,-0.0079
+Emberwild THT (1.3.7)/Sprites/Items Equipment/Armor/Chest/Emberwild THT - Armor 014.png,armor,96x96,203,23,203,23,24,gentle_pick,3.0491,0.4856,0.4907,0.0052,0.2551,0.2525,-0.0025
+Emberwild THT (1.3.7)/Sprites/Items Equipment/Armor/Chest/Emberwild THT - Armor 015.png,armor,96x96,268,31,268,31,32,gentle_pick,4.7593,0.3339,0.3356,0.0017,0.3644,0.3622,-0.0022
+Emberwild THT (1.3.7)/Sprites/Items Equipment/Armor/Chest/Emberwild THT - Armor 016.png,armor,96x96,232,23,232,23,24,gentle_pick,2.7269,0.6205,0.6317,0.0112,0.2439,0.2416,-0.0023
+Emberwild THT (1.3.7)/Sprites/Items Equipment/Armor/Chest/Emberwild THT - Armor 017.png,armor,96x96,298,23,298,23,24,gentle_pick,4.1133,0.3253,0.298,-0.0272,0.2465,0.2407,-0.0058
+Emberwild THT (1.3.7)/Sprites/Items Equipment/Armor/Chest/Emberwild THT - Armor 018.png,armor,96x96,271,23,271,23,24,gentle_pick,3.5997,0.3449,0.3169,-0.028,0.156,0.1513,-0.0047
+Emberwild THT (1.3.7)/Sprites/Items Equipment/Armor/Chest/Emberwild THT - Armor 019.png,armor,96x96,336,39,336,39,40,gentle_pick,5.2604,0.3728,0.3683,-0.0046,0.604,0.6018,-0.0022
+Emberwild THT (1.3.7)/Sprites/Items Equipment/Armor/Chest/Emberwild THT - Armor 020.png,armor,96x96,367,39,367,39,40,best_score,6.6753,0.5109,0.4509,-0.06,0.3701,0.3656,-0.0045
+Emberwild THT (1.3.7)/Sprites/Items Equipment/Armor/Chest/Emberwild THT - Armor 021.png,armor,96x96,294,23,294,23,24,gentle_pick,2.987,0.1826,0.1787,-0.0039,0.2015,0.1988,-0.0027
+Emberwild THT (1.3.7)/Sprites/Items Equipment/Armor/Chest/Emberwild THT - Armor 022.png,armor,96x96,334,23,334,23,24,gentle_pick,3.3723,0.3712,0.3682,-0.003,0.1748,0.1728,-0.002
+Emberwild THT (1.3.7)/Sprites/Items Equipment/Armor/Chest/Emberwild THT - Armor 023.png,armor,96x96,289,23,289,23,24,gentle_pick,4.1501,0.3356,0.343,0.0074,0.2659,0.2638,-0.0021
+Emberwild THT (1.3.7)/Sprites/Items Equipment/Armor/Chest/Emberwild THT - Armor 024.png,armor,96x96,221,16,221,16,24,best_score,3.1688,0.1602,0.204,0.0438,0.162,0.1599,-0.0021
+Emberwild THT (1.3.7)/Sprites/Items Equipment/Armor/Chest/Emberwild THT - Armor 025.png,armor,96x96,109,21,109,21,24,gentle_pick,2.0967,0.4579,0.4005,-0.0574,0.168,0.1651,-0.0029
+Emberwild THT (1.3.7)/Sprites/Items Equipment/Armor/Chest/Emberwild THT - Armor 026.png,armor,96x96,245,27,245,27,28,gentle_pick,5.4978,0.26,0.2614,0.0013,0.3802,0.3778,-0.0024
+Emberwild THT (1.3.7)/Sprites/Items Equipment/Armor/Chest/Emberwild THT - Armor 027.png,armor,96x96,107,23,107,23,24,gentle_pick,1.4461,0.3232,0.332,0.0088,0.2455,0.2437,-0.0018
+Emberwild THT (1.3.7)/Sprites/Items Equipment/Armor/Chest/Emberwild THT - Armor 029.png,armor,96x96,149,23,149,23,24,gentle_pick,2.8925,0.4089,0.3977,-0.0112,0.234,0.2318,-0.0022
+Emberwild THT (1.3.7)/Sprites/Items Equipment/Armor/Head/Crown Of The Fallen Star 001.png,armor,48x54,650,63,650,63,64,rescue_retry,3.983,0.1958,0.3527,0.1569,0.1969,0.1939,-0.0029
+Emberwild THT (1.3.7)/Sprites/Items Equipment/Armor/Sillouhettes/Plate Armor Sillouette 001.png,armor,96x96,4,4,4,4,4,kept_lowcolor,0.0,0.0,0.0,0.0,0.0788,0.0788,0.0
+Emberwild THT (1.3.7)/Sprites/Items Equipment/Armor/Trinkets/The False North 001 (Trinket).png,armor,48x58,1075,63,1075,63,64,rescue_retry,3.8275,0.4197,0.6255,0.2057,0.3826,0.3808,-0.0018
+Emberwild THT (1.3.7)/Sprites/Items Equipment/Bag Drops/Bag Drop 001 (Highest Drop).png,consumables,96x96,125,27,125,27,28,best_score,4.2609,0.4668,0.5099,0.0431,0.2398,0.2372,-0.0026
+Emberwild THT (1.3.7)/Sprites/Items Equipment/Bag Drops/Bag Sillouhette/Empty Bag Slot Sillouhette 001.png,consumables,96x96,6,6,6,6,6,kept_lowcolor,0.0,0.0077,0.0077,0.0,0.0685,0.0685,0.0
+Emberwild THT (1.3.7)/Sprites/Items Equipment/Consumables/Food/Bakery & Bread/round_bread_loaf_001.png,consumables,46x38,1119,63,1119,63,64,rescue_retry,4.0528,0.5567,0.6311,0.0744,0.3289,0.3268,-0.0021
+Emberwild THT (1.3.7)/Sprites/Items Equipment/Consumables/Food/Bakery & Bread/sliced_bread_loaf_001.png,consumables,46x38,947,23,947,23,24,gentle_pick,4.2977,0.7972,0.812,0.0148,0.3983,0.3966,-0.0017
+Emberwild THT (1.3.7)/Sprites/Items Equipment/Consumables/Food/Cooked Meals/cooked_omelet_001.png,consumables,36x26,552,35,552,35,36,best_score,4.7728,0.684,0.6864,0.0025,0.6248,0.6219,-0.0029
+Emberwild THT (1.3.7)/Sprites/Items Equipment/Consumables/Food/Cooked Meals/fried_egg_skillet_001.png,consumables,46x46,1074,31,1074,31,32,gentle_pick,4.3728,0.5293,0.5473,0.018,0.3669,0.365,-0.0018
+Emberwild THT (1.3.7)/Sprites/Items Equipment/Consumables/Food/Cooked Meals/meat_pie_001.png,consumables,48x46,1426,35,1426,35,36,best_score,4.5919,0.7721,0.7902,0.018,0.3722,0.3702,-0.002
+Emberwild THT (1.3.7)/Sprites/Items Equipment/Consumables/Food/Cooked Meals/meat_stew_bowl_001.png,consumables,48x46,1402,35,1402,35,36,best_score,4.5764,0.6237,0.6368,0.0131,0.2983,0.296,-0.0022
+Emberwild THT (1.3.7)/Sprites/Items Equipment/Consumables/Food/Cooked Meals/stuffed_peppers_001.png,consumables,46x38,1044,39,1044,39,40,oversat_rescue,4.9049,0.8152,0.8433,0.028,0.2869,0.2847,-0.0022
+Emberwild THT (1.3.7)/Sprites/Items Equipment/Consumables/Food/Fruit Desserts/apple_pie_001.png,consumables,46x40,1291,35,1291,35,36,gentle_pick,4.2634,0.7435,0.7559,0.0124,0.4392,0.4372,-0.002
+Emberwild THT (1.3.7)/Sprites/Items Equipment/Consumables/Food/Fruit Desserts/berry_bowl_001.png,consumables,48x42,1149,63,1149,63,64,rescue_retry,4.7796,0.864,0.8836,0.0196,0.3877,0.3849,-0.0028
+Emberwild THT (1.3.7)/Sprites/Items Equipment/Consumables/Food/Meat/ham_roast_slice_001.png,consumables,48x46,1305,58,1305,58,64,rescue_retry,3.7962,0.4939,0.5631,0.0693,0.3578,0.3559,-0.002
+Emberwild THT (1.3.7)/Sprites/Items Equipment/Consumables/Food/Meat/meat_skewer_001.png,consumables,44x44,543,35,543,35,36,best_score,3.7961,0.5505,0.6842,0.1337,0.2199,0.2178,-0.0021
+Emberwild THT (1.3.7)/Sprites/Items Equipment/Consumables/Food/Seafood Meals/clam_chowder_bowl_001.png,consumables,46x40,1123,35,1123,35,36,gentle_pick,4.4082,0.3351,0.3431,0.008,0.4324,0.4309,-0.0015
+Emberwild THT (1.3.7)/Sprites/Items Equipment/Consumables/Food/Seafood Meals/grilled_fish_001.png,consumables,48x48,968,35,968,35,36,best_score,4.235,0.5003,0.6157,0.1154,0.2963,0.2943,-0.002
+Emberwild THT (1.3.7)/Sprites/Items Equipment/Consumables/Potions/dark_tonic_bottle_001.png,consumables,32x46,831,35,831,35,36,best_score,4.8751,0.6621,0.66,-0.0021,0.4075,0.4054,-0.0021
+Emberwild THT (1.3.7)/Sprites/Items Equipment/Ingredients/Cheese 001.png,ingredients,56x64,2107,19,2107,19,20,gentle_pick,3.6877,0.5569,0.5616,0.0047,0.5714,0.5691,-0.0023
+Emberwild THT (1.3.7)/Sprites/Items Equipment/Ingredients/Crab Claw Gumbo 001.png,ingredients,64x54,2202,63,2202,63,64,rescue_retry,4.0851,0.6675,0.7208,0.0533,0.4204,0.4182,-0.0023
+Emberwild THT (1.3.7)/Sprites/Items Equipment/Ingredients/Crackers 001.png,ingredients,56x48,1712,31,1712,31,32,gentle_pick,4.2792,0.6306,0.6296,-0.001,0.5935,0.5914,-0.002
+Emberwild THT (1.3.7)/Sprites/Items Equipment/Ingredients/Emberwild Pot Pie 001.png,ingredients,64x54,2444,39,2444,39,40,oversat_rescue,4.545,0.6647,0.7069,0.0422,0.4553,0.4534,-0.0019
+Emberwild THT (1.3.7)/Sprites/Items Equipment/Ingredients/Fish & Seafood/armored_fish_001.png,ingredients,48x46,359,27,359,27,28,gentle_pick,3.7571,0.1008,0.0847,-0.0161,0.3956,0.3909,-0.0047
+Emberwild THT (1.3.7)/Sprites/Items Equipment/Ingredients/Fish & Seafood/blue_eel_001.png,ingredients,48x44,784,23,784,23,24,gentle_pick,4.3273,0.4726,0.4744,0.0018,0.3314,0.3294,-0.002
+Emberwild THT (1.3.7)/Sprites/Items Equipment/Ingredients/Fish & Seafood/brown_flounder_001.png,ingredients,48x48,769,35,769,35,36,best_score,4.9675,0.605,0.6063,0.0013,0.3426,0.3404,-0.0022
+Emberwild THT (1.3.7)/Sprites/Items Equipment/Ingredients/Fish & Seafood/frost_spine_fish_001.png,ingredients,48x48,740,27,740,27,28,gentle_pick,4.1056,0.397,0.3983,0.0012,0.4682,0.4669,-0.0014
+Emberwild THT (1.3.7)/Sprites/Items Equipment/Ingredients/Fish & Seafood/golden_fish_001.png,ingredients,48x44,735,35,735,35,36,best_score,3.7573,0.4342,0.6414,0.2072,0.3201,0.3181,-0.002
+Emberwild THT (1.3.7)/Sprites/Items Equipment/Ingredients/Fish & Seafood/green_pike_001.png,ingredients,48x42,469,27,469,27,28,gentle_pick,4.4876,0.6294,0.6318,0.0024,0.3394,0.3384,-0.0011
+Emberwild THT (1.3.7)/Sprites/Items Equipment/Ingredients/Fish & Seafood/rainbow_trout_001.png,ingredients,48x46,671,35,671,35,36,best_score,5.2568,0.5193,0.5215,0.0023,0.4057,0.4033,-0.0024
+Emberwild THT (1.3.7)/Sprites/Items Equipment/Ingredients/Fish & Seafood/raw_silver_fish_001.png,ingredients,46x42,619,27,619,27,28,gentle_pick,4.1683,0.3857,0.3909,0.0052,0.35,0.3477,-0.0024
+Emberwild THT (1.3.7)/Sprites/Items Equipment/Ingredients/Fish & Seafood/red_crab_001.png,ingredients,48x40,941,35,941,35,36,best_score,4.5086,0.6156,0.8577,0.2421,0.2606,0.2592,-0.0013
+Emberwild THT (1.3.7)/Sprites/Items Equipment/Ingredients/Fish & Seafood/striped_reef_fish_001.png,ingredients,48x42,659,19,659,19,20,gentle_pick,4.0994,0.3504,0.3574,0.0069,0.366,0.364,-0.002
+Emberwild THT (1.3.7)/Sprites/Items Equipment/Ingredients/Fish & Seafood/white_silver_fish_001.png,ingredients,48x42,617,27,617,27,28,gentle_pick,4.1004,0.2932,0.2904,-0.0028,0.4384,0.4353,-0.0031
+Emberwild THT (1.3.7)/Sprites/Items Equipment/Ingredients/Fish 001.png,ingredients,64x64,1252,35,1252,35,36,best_score,4.5019,0.1281,0.1472,0.0191,0.4494,0.4446,-0.0048
+Emberwild THT (1.3.7)/Sprites/Items Equipment/Ingredients/Fish Oil 001.png,ingredients,46x64,1753,35,1753,35,36,best_score,5.2754,0.5068,0.5112,0.0044,0.4539,0.4518,-0.0021
+Emberwild THT (1.3.7)/Sprites/Items Equipment/Ingredients/Gamey Wolf Kabob 001.png,ingredients,64x54,1369,35,1369,35,36,best_score,4.9069,0.6361,0.7339,0.0978,0.2395,0.2378,-0.0017
+Emberwild THT (1.3.7)/Sprites/Items Equipment/Ingredients/Meat/raw_steak_cut_001.png,ingredients,46x50,1377,27,1377,27,28,gentle_pick,4.1002,0.4858,0.4889,0.0031,0.3943,0.3925,-0.0018
+Emberwild THT (1.3.7)/Sprites/Items Equipment/Ingredients/Mushroom 001.png,ingredients,32x32,592,35,592,35,36,best_score,3.3038,0.4287,0.5642,0.1355,0.3282,0.3264,-0.0018
+Emberwild THT (1.3.7)/Sprites/Items Equipment/Ingredients/Oyster 001.png,ingredients,32x32,537,42,537,42,48,rescue_retry,3.3906,0.188,0.3807,0.1927,0.3793,0.3771,-0.0022
+Emberwild THT (1.3.7)/Sprites/Items Equipment/Ingredients/Pickled Mushrooms 001.png,ingredients,48x64,2291,63,2291,63,64,rescue_retry,4.4203,0.6426,0.6966,0.0539,0.3575,0.3559,-0.0016
+Emberwild THT (1.3.7)/Sprites/Items Equipment/Ingredients/Seasoned Loaf 001.png,ingredients,64x54,2127,63,2127,63,64,rescue_retry,3.9787,0.6526,0.7014,0.0487,0.3808,0.3788,-0.002
+Emberwild THT (1.3.7)/Sprites/Items Equipment/Weapons/Dagger/VorrikΓÇÖs Rift-Ripper 001 (Dagger).png,weapons,54x78,1120,63,1120,63,64,rescue_retry,4.5827,0.3704,0.5264,0.156,0.2587,0.2561,-0.0025
+Emberwild THT (1.3.7)/Sprites/Items Equipment/Weapons/Offhand/Starfall Grimoire 001 (Spell Book).png,weapons,48x60,1501,63,1501,63,64,rescue_retry,4.1679,0.3841,0.4452,0.0611,0.2442,0.2406,-0.0036
+Emberwild THT (1.3.7)/Sprites/Items Equipment/Weapons/Sword/Emberwild THT - Sword 001.png,weapons,96x96,98,17,98,17,20,best_score,3.3869,0.1731,0.3948,0.2217,0.1058,0.1018,-0.004
+Emberwild THT (1.3.7)/Sprites/Per Dungeon Sprites/ Abandoned Space Station/Enemies/Minions/Ground/Space Enemy 001.png,dungeon,64x86,1457,23,1457,23,24,gentle_pick,5.6527,0.2552,0.2627,0.0075,0.1995,0.1977,-0.0018
+Emberwild THT (1.3.7)/Sprites/Per Dungeon Sprites/ Abandoned Space Station/Enemies/Minions/Ground/Space Enemy 002.png,dungeon,64x78,1237,31,1237,31,32,best_score,3.9608,0.2963,0.3682,0.0718,0.1647,0.1629,-0.0018
+Emberwild THT (1.3.7)/Sprites/Per Dungeon Sprites/ Abandoned Space Station/Enemies/Minions/Ground/Space Enemy 003.png,dungeon,64x60,946,23,946,23,24,gentle_pick,4.9412,0.3809,0.3448,-0.036,0.194,0.1907,-0.0033
+Emberwild THT (1.3.7)/Sprites/Per Dungeon Sprites/ Abandoned Space Station/Tiles/Decorative/Boss Platform 001.png,dungeon,64x64,1358,24,1358,24,24,gentle_pick,2.7137,0.2729,0.276,0.0031,0.269,0.2672,-0.0018
+Emberwild THT (1.3.7)/Sprites/Per Dungeon Sprites/ Abandoned Space Station/Tiles/Decorative/Broken Wall.png,dungeon,64x64,2057,24,2057,24,24,gentle_pick,3.0301,0.2451,0.2394,-0.0057,0.1676,0.1651,-0.0025
+Emberwild THT (1.3.7)/Sprites/Per Dungeon Sprites/ Abandoned Space Station/Tiles/Decorative/Crosswalk Platform.png,dungeon,64x64,1170,24,1170,24,24,gentle_pick,2.6748,0.2302,0.2322,0.002,0.1911,0.1893,-0.0018
+Emberwild THT (1.3.7)/Sprites/Per Dungeon Sprites/ Abandoned Space Station/Tiles/Decorative/Wall Panel 001.png,dungeon,64x64,2723,24,2723,24,24,gentle_pick,4.1834,0.2447,0.2328,-0.012,0.1976,0.1951,-0.0025
+Emberwild THT (1.3.7)/Sprites/Player/Knight/Rotations/Knight east.png,player,92x92,32,19,32,19,24,best_score,1.4885,0.2472,0.5972,0.35,0.1949,0.1936,-0.0013
+Emberwild THT (1.3.7)/Sprites/Player/Knight/Rotations/Knight north-east.png,player,92x92,32,18,32,18,24,best_score,1.4401,0.3535,0.6083,0.2548,0.2691,0.2675,-0.0017
+Emberwild THT (1.3.7)/Sprites/Player/Knight/Rotations/Knight north-west.png,player,92x92,35,22,35,22,24,best_score,1.48,0.3233,0.5467,0.2234,0.2745,0.273,-0.0015
+Emberwild THT (1.3.7)/Sprites/Player/Knight/Rotations/Knight north.png,player,92x92,29,18,29,18,24,best_score,1.2288,0.3883,0.6306,0.2423,0.2859,0.2843,-0.0016
+Emberwild THT (1.3.7)/Sprites/Player/Knight/Rotations/Knight south-east.png,player,92x92,33,19,33,19,24,gentle_pick,1.8833,0.1968,0.1527,-0.0441,0.1745,0.1725,-0.002
+Emberwild THT (1.3.7)/Sprites/Player/Knight/Rotations/Knight south-west.png,player,92x92,30,20,30,20,24,gentle_pick,1.7804,0.1528,0.12,-0.0327,0.1926,0.191,-0.0016
+Emberwild THT (1.3.7)/Sprites/Player/Knight/Rotations/Knight south.png,player,92x92,39,22,39,22,24,gentle_pick,2.2952,0.1755,0.1262,-0.0494,0.1871,0.1845,-0.0026
+Emberwild THT (1.3.7)/Sprites/Player/Knight/Rotations/Knight west.png,player,92x92,32,19,32,19,24,best_score,1.5571,0.2008,0.4522,0.2514,0.2282,0.2261,-0.002
+Emberwild THT (1.3.7)/Sprites/Professions/Alchemy Table 001.png,professions,54x64,1751,63,1751,63,64,rescue_retry,4.8129,0.6547,0.5984,-0.0563,0.3062,0.3021,-0.0041
+Emberwild THT (1.3.7)/Sprites/Professions/Blacksmithing 001.png,professions,64x64,1918,27,1918,27,28,gentle_pick,4.5793,0.1495,0.1489,-0.0006,0.2181,0.2126,-0.0055
+Emberwild THT (1.3.7)/Sprites/Professions/Blast Furnace 001.png,professions,42x64,649,63,649,63,64,rescue_retry,3.89,0.2482,0.299,0.0508,0.211,0.2073,-0.0037
+Emberwild THT (1.3.7)/Sprites/Professions/Cooking Fire 001.png,professions,58x64,1238,63,1238,63,64,rescue_retry,4.8067,0.4775,0.5848,0.1074,0.2767,0.2751,-0.0017
+Emberwild THT (1.3.7)/Sprites/Professions/Copper Mining Node 001.png,professions,64x64,2311,35,2311,35,36,best_score,5.1901,0.3435,0.3841,0.0406,0.2613,0.2588,-0.0024
+Emberwild THT (1.3.7)/Sprites/Professions/Enchanting Table 001.png,professions,46x64,1077,35,1077,35,36,best_score,6.247,0.3219,0.332,0.0101,0.3349,0.3321,-0.0028
+Emberwild THT (1.3.7)/Sprites/Professions/Furnace 001.png,professions,46x64,1540,63,1540,63,64,rescue_retry,3.4002,0.2818,0.3868,0.1049,0.3142,0.3124,-0.0018
+Emberwild THT (1.3.7)/Sprites/Professions/Gem Carver 001.png,professions,54x64,1842,55,1842,55,56,rescue_retry,3.9531,0.5195,0.6403,0.1208,0.2581,0.255,-0.0031
+Emberwild THT (1.3.7)/Sprites/Professions/Leather Making 001.png,professions,46x64,1005,35,1005,35,36,best_score,3.3183,0.5547,0.7965,0.2418,0.2858,0.2838,-0.002
+Emberwild THT (1.3.7)/Sprites/Professions/Tailoring 001.png,professions,46x64,1804,35,1804,35,36,rescue_retry,5.5055,0.4911,0.6188,0.1276,0.2769,0.2725,-0.0044
+Emberwild THT (1.3.7)/Sprites/Professions/Wood Working Table 001.png,professions,54x64,1580,62,1580,62,64,rescue_retry,2.9275,0.5342,0.7622,0.2281,0.2564,0.2544,-0.0019
+Emberwild THT (1.3.7)/Sprites/Projectiles/All Projectile Sprites/Curse Projectiles/Emberwild THT UI - Curse Projectile 001 (16 x 32).png,projectiles,16x32,161,23,161,23,24,gentle_pick,3.4405,0.9175,0.9192,0.0017,0.7477,0.7459,-0.0018
+Emberwild THT (1.3.7)/Sprites/Projectiles/All Projectile Sprites/Curse Projectiles/Emberwild THT UI - Curse Projectile 002 (16 x 32).png,projectiles,16x32,167,51,167,51,56,rescue_retry,3.5589,0.5952,0.5962,0.001,0.487,0.4851,-0.0019
+Emberwild THT (1.3.7)/Sprites/Projectiles/All Projectile Sprites/Curse Projectiles/Emberwild THT UI - Curse Projectile 004 (16 x 32).png,projectiles,16x32,152,54,152,54,56,rescue_retry,3.0982,0.4461,0.4458,-0.0003,0.6501,0.6483,-0.0018
+Emberwild THT (1.3.7)/Sprites/Projectiles/All Projectile Sprites/Curse Projectiles/Emberwild THT UI - Curse Projectile 005 (16 x 32).png,projectiles,16x32,209,31,209,31,32,gentle_pick,3.4271,0.3091,0.3114,0.0022,0.4777,0.4757,-0.002
+Emberwild THT (1.3.7)/Sprites/Projectiles/All Projectile Sprites/Curse Projectiles/Emberwild THT UI - Curse Projectile 03 (16 x 32).png,projectiles,16x32,95,25,95,25,28,best_score,3.6343,0.2672,0.3111,0.0439,0.4841,0.4826,-0.0015
+Emberwild THT (1.3.7)/Sprites/Projectiles/All Projectile Sprites/Dark Magic Projectiles/Emberwild THT UI - Dark Magic Projectile 001 (16 x 32).png,projectiles,16x32,107,22,107,22,24,best_score,3.5621,0.1529,0.1388,-0.0141,0.1908,0.1876,-0.0032
+Emberwild THT (1.3.7)/Sprites/Projectiles/All Projectile Sprites/Dark Magic Projectiles/Emberwild THT UI - Dark Magic Projectile 002 (16 x 32).png,projectiles,16x32,161,60,161,60,64,rescue_retry,2.9009,0.6752,0.6773,0.0021,0.637,0.6355,-0.0015
+Emberwild THT (1.3.7)/Sprites/Projectiles/All Projectile Sprites/Dark Magic Projectiles/Emberwild THT UI - Dark Magic Projectile 003 (16 x 32).png,projectiles,16x32,150,31,150,31,32,best_score,4.4531,0.5771,0.5783,0.0012,0.8208,0.8195,-0.0013
+Emberwild THT (1.3.7)/Sprites/Projectiles/All Projectile Sprites/Dark Magic Projectiles/Purple Projectile 001.png,projectiles,8x8,13,13,13,13,13,kept_lowcolor,0.0,0.3889,0.3889,0.0,0.6688,0.6688,0.0
+Emberwild THT (1.3.7)/Sprites/Projectiles/All Projectile Sprites/Dark Magic Projectiles/Purple Projectile 002.png,projectiles,16x48,200,19,200,19,20,gentle_pick,3.3516,0.2881,0.2893,0.0012,0.771,0.7692,-0.0018
+Emberwild THT (1.3.7)/Sprites/Projectiles/All Projectile Sprites/Earth Projectiles/Emberwild THT UI - Earth Projectile 001 (16 x 32).png,projectiles,16x32,102,27,102,27,28,gentle_pick,3.0694,0.3856,0.3861,0.0005,0.5584,0.5573,-0.0011
+Emberwild THT (1.3.7)/Sprites/Projectiles/All Projectile Sprites/Earth Projectiles/Emberwild THT UI - Earth Projectile 002(16 x 32).png,projectiles,16x32,159,31,159,31,32,best_score,3.7897,0.3992,0.4003,0.0011,0.7666,0.7647,-0.0019
+Emberwild THT (1.3.7)/Sprites/Projectiles/All Projectile Sprites/Earth Projectiles/Emberwild THT UI - Earth Projectile 003 (16 x 32).png,projectiles,16x32,149,31,149,31,32,best_score,5.176,0.5778,0.5573,-0.0206,0.359,0.3562,-0.0028
+Emberwild THT (1.3.7)/Sprites/Projectiles/All Projectile Sprites/Earth Projectiles/Emberwild THT UI - Earth Projectile 004 (16 x 32).png,projectiles,16x32,150,31,150,31,32,best_score,4.1037,0.8361,0.8429,0.0068,0.5251,0.5234,-0.0018
+Emberwild THT (1.3.7)/Sprites/Projectiles/All Projectile Sprites/Fire Projectiles/Emberwild THT UI - Fire Projectile 001 (16 x 32).png,projectiles,16x32,165,19,165,19,20,gentle_pick,3.2729,0.9475,0.9488,0.0013,0.8796,0.8782,-0.0014
+Emberwild THT (1.3.7)/Sprites/Projectiles/All Projectile Sprites/Fire Projectiles/Emberwild THT UI - Fire Projectile 002 (16 x 32).png,projectiles,16x32,117,31,117,31,32,best_score,4.7778,0.65,0.6456,-0.0044,0.5146,0.511,-0.0036
+Emberwild THT (1.3.7)/Sprites/Projectiles/All Projectile Sprites/Fire Projectiles/Emberwild THT UI - Fire Projectile 003 (16 x 32).png,projectiles,16x32,165,63,165,63,64,rescue_retry,3.6509,0.6404,0.6404,0.0,0.5554,0.5538,-0.0016
+Emberwild THT (1.3.7)/Sprites/Projectiles/All Projectile Sprites/Fire Projectiles/Orange Projectile 001.png,projectiles,16x32,125,19,125,19,20,gentle_pick,3.3897,0.6816,0.6825,0.0008,0.7947,0.7933,-0.0014
+Emberwild THT (1.3.7)/Sprites/Projectiles/All Projectile Sprites/Frost Projectiles/Blue Projectile 001.png,projectiles,14x22,115,31,115,31,32,gentle_pick,3.2694,0.5405,0.5415,0.0011,0.7262,0.7243,-0.0019
+Emberwild THT (1.3.7)/Sprites/Projectiles/All Projectile Sprites/Frost Projectiles/Blue Projectile 002.png,projectiles,16x64,326,27,326,27,28,gentle_pick,3.3522,0.5756,0.5781,0.0025,0.6971,0.6951,-0.002
+Emberwild THT (1.3.7)/Sprites/Projectiles/All Projectile Sprites/Frost Projectiles/Emberwild THT UI - Frost Projectile 001 (16 x 32).png,projectiles,16x32,149,27,149,27,28,gentle_pick,3.4273,0.8671,0.8685,0.0015,0.9295,0.928,-0.0015
+Emberwild THT (1.3.7)/Sprites/Projectiles/All Projectile Sprites/Frost Projectiles/Emberwild THT UI - Frost Projectile 002 (16 x 32).png,projectiles,16x32,141,25,141,25,28,gentle_pick,3.3662,0.5957,0.5969,0.0012,0.9726,0.9711,-0.0015
+Emberwild THT (1.3.7)/Sprites/Projectiles/All Projectile Sprites/Frost Projectiles/Emberwild THT UI - Frost Projectile 003 (16 x 32).png,projectiles,16x32,110,31,110,31,32,best_score,3.897,0.4491,0.467,0.0179,0.675,0.6731,-0.0019
+Emberwild THT (1.3.7)/Sprites/Projectiles/All Projectile Sprites/Holy Projectiles/Emberwild THT UI - Holy Projectile 001 (16 x 32).png,projectiles,16x32,109,19,109,19,20,gentle_pick,3.0394,0.8994,0.9012,0.0019,0.9122,0.9109,-0.0013
+Emberwild THT (1.3.7)/Sprites/Projectiles/All Projectile Sprites/Holy Projectiles/Emberwild THT UI - Holy Projectile 002 (16 x 32).png,projectiles,16x32,126,31,126,31,32,gentle_pick,3.4221,0.7069,0.7097,0.0028,0.7444,0.7426,-0.0018
+Emberwild THT (1.3.7)/Sprites/Projectiles/All Projectile Sprites/Holy Projectiles/Emberwild THT UI - Holy Projectile 003 (16 x 32).png,projectiles,16x32,123,31,123,31,32,best_score,4.5262,0.4534,0.4533,-0.0001,0.9449,0.9427,-0.0022
+Emberwild THT (1.3.7)/Sprites/Projectiles/All Projectile Sprites/Poison Projectiles/Emberwild THT UI - Poison Projectile 001 (16 x 32).png,projectiles,16x32,174,31,174,31,32,best_score,4.3505,0.8787,0.8803,0.0017,0.6672,0.6661,-0.0011
+Emberwild THT (1.3.7)/Sprites/Projectiles/All Projectile Sprites/Poison Projectiles/Emberwild THT UI - Poison Projectile 002 (16 x 24).png,projectiles,16x24,125,31,125,31,32,best_score,3.7672,0.8765,0.8787,0.0021,0.679,0.6778,-0.0012
+Emberwild THT (1.3.7)/Sprites/Projectiles/All Projectile Sprites/Rockets/Rocket Projectile 001 (Frame 2).png,projectiles,16x32,117,23,117,23,24,gentle_pick,2.8856,0.3627,0.3818,0.0191,0.2841,0.2819,-0.0022
+Emberwild THT (1.3.7)/Sprites/Projectiles/All Projectile Sprites/Rockets/Rocket Projectile 001.png,projectiles,16x32,121,23,121,23,24,gentle_pick,3.36,0.3625,0.3822,0.0197,0.283,0.2808,-0.0022
+Emberwild THT (1.3.7)/Sprites/Projectiles/All Projectile Sprites/Void Projectiles/Emberwild THT UI - Void Projectile 001 (16 x 32).png,projectiles,16x32,206,26,206,26,28,best_score,3.5924,0.9297,0.9357,0.006,0.4854,0.4838,-0.0016
+Emberwild THT (1.3.7)/Sprites/World/Decorations/Barrels/Barrel 001.png,decor,32x40,475,23,475,23,24,gentle_pick,3.8384,0.2123,0.1771,-0.0352,0.2359,0.2301,-0.0058
+Emberwild THT (1.3.7)/Sprites/World/Decorations/Barrels/Barrel 002.png,decor,36x52,655,23,655,23,24,gentle_pick,3.7452,0.2402,0.2002,-0.04,0.2129,0.2077,-0.0052
+Emberwild THT (1.3.7)/Sprites/World/Decorations/Crates/Crate 001.png,decor,36x44,1088,23,1088,23,24,gentle_pick,2.6071,0.189,0.1826,-0.0065,0.2683,0.266,-0.0023
+Emberwild THT (1.3.7)/Sprites/World/Decorations/Crates/Crate 002.png,decor,36x42,738,22,738,22,24,gentle_pick,2.7849,0.1701,0.1929,0.0228,0.206,0.2039,-0.002
+Emberwild THT (1.3.7)/Sprites/World/Decorations/Flowers & Folliage/Flower 001.png,decor,56x56,1229,23,1229,23,24,gentle_pick,5.4455,0.3464,0.1828,-0.1635,0.23,0.2201,-0.0099
+Emberwild THT (1.3.7)/Sprites/World/Decorations/Flowers & Folliage/Mushrooms 001.png,decor,32x32,583,23,583,23,24,gentle_pick,3.5046,0.1419,0.0886,-0.0532,0.1818,0.178,-0.0038
+Emberwild THT (1.3.7)/Sprites/World/Decorations/Flowers & Folliage/Void Mushrooms 001.png,decor,16x20,68,23,68,23,24,gentle_pick,3.2849,0.4881,0.4887,0.0005,0.311,0.3103,-0.0007
+Emberwild THT (1.3.7)/Sprites/World/Decorations/Lockers/Locker Closed 001.png,decor,32x78,77,10,77,10,24,gentle_pick,2.3772,0.0016,0.0016,0.0,0.419,0.4186,-0.0004
+Emberwild THT (1.3.7)/Sprites/World/Decorations/Lockers/Locker Open 001.png,decor,36x78,155,13,155,13,24,gentle_pick,3.3473,0.0,0.0,0.0,0.258,0.2571,-0.0009
+Emberwild THT (1.3.7)/Sprites/World/Decorations/Lockers/Locker Wall 001.png,decor,32x78,74,9,74,9,24,gentle_pick,2.2795,0.0,0.0,0.0,0.4361,0.4328,-0.0033
+Emberwild THT (1.3.7)/Sprites/World/Decorations/Lockers/Locker Wall 002.png,decor,32x78,74,9,74,9,24,gentle_pick,1.1029,0.0,0.0,0.0,0.4282,0.4265,-0.0017
+Emberwild THT (1.3.7)/Sprites/World/Decorations/Other Decorations/Bones 001.png,decor,32x24,276,23,276,23,24,gentle_pick,2.886,0.101,0.0634,-0.0376,0.3634,0.3602,-0.0032
+Emberwild THT (1.3.7)/Sprites/World/Decorations/Other Decorations/Chest 001.png,decor,32x32,452,23,452,23,24,gentle_pick,4.4768,0.1592,0.1036,-0.0556,0.2812,0.2731,-0.0081
+Emberwild THT (1.3.7)/Sprites/World/Decorations/Other Decorations/Pirates Banner 001.png,decor,36x54,695,23,695,23,24,gentle_pick,3.7168,0.1558,0.1366,-0.0192,0.2215,0.2189,-0.0026
+Emberwild THT (1.3.7)/Sprites/World/Decorations/Other Decorations/Rope 001.png,decor,56x46,1490,23,1490,23,24,gentle_pick,2.9628,0.2412,0.2332,-0.0079,0.3061,0.3036,-0.0025
+Emberwild THT (1.3.7)/Sprites/World/Decorations/Other Decorations/Vase 001.png,decor,36x56,1118,23,1118,23,24,gentle_pick,3.3886,0.1434,0.1161,-0.0273,0.2742,0.2708,-0.0034
+Emberwild THT (1.3.7)/Sprites/World/Decorations/Poles/Pole 001.png,decor,32x68,1329,23,1329,23,24,gentle_pick,4.5642,0.168,0.0886,-0.0793,0.243,0.235,-0.008
+Emberwild THT (1.3.7)/Sprites/World/Decorations/Rubble/Rubble 001.png,decor,48x32,629,23,629,23,24,gentle_pick,3.2999,0.0855,0.0683,-0.0171,0.2686,0.2655,-0.0031
+Emberwild THT (1.3.7)/Sprites/World/Floors/Candy Land/Cookie Floor 001.png,floors,32x32,818,24,818,24,24,gentle_pick,3.416,0.6779,0.6792,0.0012,0.7633,0.7616,-0.0016
+Emberwild THT (1.3.7)/Sprites/World/Floors/Candy Land/Cookie Floor 002.png,floors,32x32,787,24,787,24,24,gentle_pick,2.8818,0.7243,0.7271,0.0027,0.7099,0.7089,-0.001
+Emberwild THT (1.3.7)/Sprites/World/Floors/Candy Land/Cookie Floor 003.png,floors,32x32,788,24,788,24,24,gentle_pick,2.792,0.7088,0.7111,0.0023,0.7321,0.7303,-0.0018
+Emberwild THT (1.3.7)/Sprites/World/Floors/Candy Land/Gram Cracker Decorative Floor 001.png,floors,32x32,970,24,970,24,24,gentle_pick,3.5895,0.7221,0.7235,0.0014,0.714,0.7119,-0.0021
+Emberwild THT (1.3.7)/Sprites/World/Floors/Candy Land/Gram Cracker Horizontal Floor 001.png,floors,32x32,820,24,820,24,24,gentle_pick,2.9189,0.7661,0.7692,0.0031,0.583,0.5812,-0.0018
+Emberwild THT (1.3.7)/Sprites/World/Floors/Candy Land/Gram Cracker Horizontal Floor 002.png,floors,32x32,800,23,800,23,24,gentle_pick,3.1227,0.7366,0.7368,0.0002,0.6784,0.6753,-0.0031
+Emberwild THT (1.3.7)/Sprites/World/Floors/Candy Land/Gram Cracker Horizontal Floor 003.png,floors,32x32,778,24,778,24,24,gentle_pick,3.4014,0.7689,0.7726,0.0037,0.5277,0.5256,-0.0022
+Emberwild THT (1.3.7)/Sprites/World/Floors/Candy Land/Gram Cracker Sideways Floor 001.png,floors,32x32,861,24,861,24,24,gentle_pick,3.1123,0.623,0.6244,0.0014,0.8381,0.8361,-0.002
+Emberwild THT (1.3.7)/Sprites/World/Floors/Candy Land/Gram Cracker Sideways Floor 002.png,floors,32x32,886,24,886,24,24,gentle_pick,3.36,0.5873,0.5877,0.0005,0.8882,0.8861,-0.0021
+Emberwild THT (1.3.7)/Sprites/World/Floors/Candy Land/Gram Cracker Sideways Floor 003.png,floors,32x32,854,24,854,24,24,gentle_pick,3.0023,0.5952,0.5955,0.0003,0.8868,0.8838,-0.0029
+Emberwild THT (1.3.7)/Sprites/World/Floors/Candy Land/Gram Cracker Sideways Floor 004.png,floors,32x32,811,24,811,24,24,gentle_pick,2.9287,0.6857,0.6872,0.0015,0.7541,0.7527,-0.0014
+Emberwild THT (1.3.7)/Sprites/World/Floors/Candy Land/Gram Cracker Vertical Floor 001.png,floors,32x32,669,21,669,21,24,gentle_pick,2.3903,0.6038,0.6047,0.0009,0.8643,0.8621,-0.0022
+Emberwild THT (1.3.7)/Sprites/World/Floors/Candy Land/Gram Cracker Vertical Floor 002.png,floors,32x32,823,24,823,24,24,gentle_pick,3.2747,0.7252,0.7274,0.0022,0.6976,0.6955,-0.0021
+Emberwild THT (1.3.7)/Sprites/World/Floors/Candy Land/Pastry Floor 001.png,floors,32x32,959,32,959,32,32,gentle_pick,7.1689,0.6002,0.5995,-0.0007,0.7188,0.7167,-0.0021
+Emberwild THT (1.3.7)/Sprites/World/Floors/Candy Land/Pastry Floor 002.png,floors,32x32,1015,32,1015,32,32,gentle_pick,7.3792,0.6283,0.6263,-0.002,0.6572,0.655,-0.0022
+Emberwild THT (1.3.7)/Sprites/World/Floors/Candy Land/Waffle Floor 001.png,floors,32x32,486,24,486,24,24,gentle_pick,3.5697,0.5924,0.5937,0.0012,0.8449,0.843,-0.0018
+Emberwild THT (1.3.7)/Sprites/World/Floors/Candy Land/Waffle Floor 002.png,floors,32x32,491,24,491,24,24,gentle_pick,3.5306,0.4444,0.445,0.0006,0.9127,0.9105,-0.0023
+Emberwild THT (1.3.7)/Sprites/World/Floors/Candy Land/Waffle Floor 003.png,floors,32x32,266,17,266,17,24,gentle_pick,3.2656,0.4792,0.4793,0.0001,0.9159,0.9134,-0.0025
+Emberwild THT (1.3.7)/Sprites/World/Floors/Decorative Floors/Boss Platform 001.png,floors,64x64,1358,24,1358,24,24,gentle_pick,2.7137,0.2729,0.276,0.0031,0.269,0.2672,-0.0018
+Emberwild THT (1.3.7)/Sprites/World/Floors/Decorative Floors/Crosswalk Platform.png,floors,64x64,1170,24,1170,24,24,gentle_pick,2.6748,0.2302,0.2322,0.002,0.1911,0.1893,-0.0018
+Emberwild THT (1.3.7)/Sprites/World/Floors/Decorative Floors/Grate 001.png,floors,48x48,566,22,566,22,24,gentle_pick,2.7393,0.2238,0.1868,-0.0371,0.1044,0.1015,-0.0029
+Emberwild THT (1.3.7)/Sprites/World/Floors/Decorative Floors/Middle Room Tile 001.png,floors,75x76,2942,24,2942,24,24,gentle_pick,3.942,0.2577,0.2062,-0.0515,0.167,0.1627,-0.0043
+Emberwild THT (1.3.7)/Sprites/World/Floors/Gravel/Rough Stone Tile (Small).png,floors,32x32,191,5,191,5,24,gentle_pick,1.5212,0.1151,0.1201,0.005,0.1426,0.1407,-0.0019
+Emberwild THT (1.3.7)/Sprites/World/Floors/Gravel/Rough Stone Tile 001.png,floors,64x64,232,6,232,6,24,gentle_pick,1.4777,0.115,0.1255,0.0105,0.142,0.1405,-0.0015
+Emberwild THT (1.3.7)/Sprites/World/Floors/Gravel/Rough Stone Tile 002.png,floors,64x64,228,7,228,7,24,gentle_pick,1.513,0.1155,0.1234,0.0079,0.1418,0.1402,-0.0017
+Emberwild THT (1.3.7)/Sprites/World/Floors/Space/Tiles/Spaceship Floor 001.png,floors,32x32,132,14,132,14,24,gentle_pick,1.9766,0.1593,0.1505,-0.0087,0.2594,0.2568,-0.0025
+Emberwild THT (1.3.7)/Sprites/World/Floors/Starfall/ASTRAL_EYE_RING_BOSS_STAMP_128_A.png,floors,128x128,3898,24,3898,24,24,gentle_pick,3.6685,0.2413,0.2318,-0.0095,0.2205,0.2171,-0.0034
+Emberwild THT (1.3.7)/Sprites/World/Floors/Starfall/ASTRAL_RITUAL_CIRCLE_STAMP_64_A.png,floors,64x64,876,24,876,24,24,gentle_pick,4.9085,0.2342,0.2213,-0.0129,0.2554,0.2516,-0.0038
+Emberwild THT (1.3.7)/Sprites/World/Floors/Starfall/ASTRAL_WARDEN_SIGIL_BOSS_STAMP_128_A.png,floors,128x128,5427,24,5427,24,24,gentle_pick,5.5089,0.3521,0.3418,-0.0103,0.2737,0.2692,-0.0044
+Emberwild THT (1.3.7)/Sprites/World/Floors/Starfall/GRAVEL_FLOOR_FINISHED_001_64X64.png,floors,64x64,155,11,155,11,24,gentle_pick,2.5435,0.1441,0.1424,-0.0017,0.3066,0.304,-0.0025
+Emberwild THT (1.3.7)/Sprites/World/Floors/Starfall/GRAVEL_VOID_PATTERN_FINISHED_FLOOR_001_128X128.png,floors,128x128,1327,24,1327,24,24,gentle_pick,4.1196,0.314,0.3176,0.0035,0.3121,0.3097,-0.0023
+Emberwild THT (1.3.7)/Sprites/World/Floors/Starfall/LARGE_VOID_BAY_OPEN_S_A.png,floors,32x32,395,24,395,24,24,gentle_pick,4.4372,0.3038,0.3147,0.0109,0.3295,0.328,-0.0016
+Emberwild THT (1.3.7)/Sprites/World/Floors/Starfall/LARGE_VOID_L_CORNER_NE_A.png,floors,32x32,463,24,463,24,24,gentle_pick,4.9896,0.2989,0.3068,0.0079,0.3439,0.3422,-0.0017
+Emberwild THT (1.3.7)/Sprites/World/Floors/Starfall/LARGE_VOID_L_CORNER_NW_A.png,floors,32x32,413,24,413,24,24,gentle_pick,4.793,0.3114,0.3236,0.0122,0.3399,0.3378,-0.0021
+Emberwild THT (1.3.7)/Sprites/World/Floors/Starfall/LARGE_VOID_L_CORNER_NW_B.png,floors,32x32,459,24,459,24,24,gentle_pick,4.8379,0.3049,0.317,0.0121,0.3373,0.3361,-0.0013
+Emberwild THT (1.3.7)/Sprites/World/Floors/Starfall/LARGE_VOID_L_CORNER_NW_C.png,floors,32x32,391,24,391,24,24,gentle_pick,4.721,0.3159,0.327,0.0111,0.3335,0.3314,-0.0021
+Emberwild THT (1.3.7)/Sprites/World/Floors/Starfall/LARGE_VOID_L_CORNER_SE_A.png,floors,32x32,463,24,463,24,24,gentle_pick,4.9896,0.2989,0.3068,0.0079,0.3439,0.3422,-0.0017
+Emberwild THT (1.3.7)/Sprites/World/Floors/Starfall/LARGE_VOID_L_CORNER_SW_A.png,floors,32x32,459,24,459,24,24,gentle_pick,4.7389,0.2996,0.3092,0.0096,0.3352,0.3338,-0.0013
+Emberwild THT (1.3.7)/Sprites/World/Floors/Starfall/LARGE_VOID_L_CORNER_SW_B.png,floors,32x32,341,24,341,24,24,gentle_pick,4.6712,0.3021,0.315,0.0129,0.3359,0.3342,-0.0017
+Emberwild THT (1.3.7)/Sprites/World/Floors/Starfall/SMALL_VOID_PIT_CENTER_32_A.png,floors,32x32,838,24,838,24,24,gentle_pick,4.0153,0.2823,0.2864,0.0041,0.2461,0.2433,-0.0028
+Emberwild THT (1.3.7)/Sprites/World/Floors/Starfall/SMALL_VOID_PIT_CENTER_32_B.png,floors,32x32,852,24,852,24,24,gentle_pick,3.8486,0.2806,0.2838,0.0032,0.2464,0.2433,-0.0031
+Emberwild THT (1.3.7)/Sprites/World/Floors/Starfall/STARFALL_PLATFORM_2X2_BOTTOM_LEFT.png,floors,32x32,837,24,837,24,24,gentle_pick,3.793,0.1994,0.1919,-0.0074,0.2928,0.2895,-0.0033
+Emberwild THT (1.3.7)/Sprites/World/Floors/Starfall/STARFALL_PLATFORM_2X2_BOTTOM_RIGHT.png,floors,32x32,837,24,837,24,24,gentle_pick,3.793,0.1994,0.1919,-0.0074,0.2928,0.2895,-0.0033
+Emberwild THT (1.3.7)/Sprites/World/Floors/Starfall/STARFALL_PLATFORM_2X2_TOP_LEFT.png,floors,32x32,837,24,837,24,24,gentle_pick,3.793,0.1994,0.1919,-0.0074,0.2928,0.2895,-0.0033
+Emberwild THT (1.3.7)/Sprites/World/Floors/Starfall/STARFALL_PLATFORM_2X2_TOP_RIGHT.png,floors,32x32,837,24,837,24,24,gentle_pick,3.793,0.1994,0.1919,-0.0074,0.2928,0.2895,-0.0033
+Emberwild THT (1.3.7)/Sprites/World/Floors/Starfall/STARFALL_RELIC_PANEL_VERTICAL_32_A.png,floors,32x32,637,24,637,24,24,gentle_pick,3.0511,0.234,0.232,-0.0021,0.24,0.2379,-0.0021
+Emberwild THT (1.3.7)/Sprites/World/Floors/Starfall/STARFALL_RIFT_GRATE_FLOOR_STAMP_64_A.png,floors,64x64,1466,20,1466,20,24,gentle_pick,3.5774,0.2649,0.2906,0.0256,0.1782,0.1767,-0.0015
+Emberwild THT (1.3.7)/Sprites/World/Floors/Starfall/STARFALL_STONE_BASE_A.png,floors,32x32,93,9,93,9,24,gentle_pick,2.4336,0.1442,0.1416,-0.0026,0.3048,0.3024,-0.0023
+Emberwild THT (1.3.7)/Sprites/World/Floors/Starfall/STARFALL_STONE_BASE_B.png,floors,32x32,126,9,126,9,24,gentle_pick,2.4476,0.1439,0.1416,-0.0023,0.3049,0.3026,-0.0023
+Emberwild THT (1.3.7)/Sprites/World/Floors/Starfall/STARFALL_STONE_BASE_C.png,floors,32x32,110,9,110,9,24,gentle_pick,2.4915,0.1429,0.1414,-0.0015,0.3069,0.3046,-0.0023
+Emberwild THT (1.3.7)/Sprites/World/Floors/Starfall/STARFALL_STONE_BASE_D.png,floors,32x32,119,10,119,10,24,gentle_pick,2.4544,0.1437,0.1414,-0.0023,0.3064,0.3041,-0.0023
+Emberwild THT (1.3.7)/Sprites/World/Floors/Starfall/STARFALL_STONE_BLUE_CRACK_BASE_32_A.png,floors,32x32,747,24,747,24,24,gentle_pick,2.7793,0.1957,0.1955,-0.0003,0.2632,0.2606,-0.0026
+Emberwild THT (1.3.7)/Sprites/World/Floors/Starfall/STARFALL_STONE_BLUE_DUST_BASE_32_A.png,floors,32x32,635,19,635,19,24,gentle_pick,3.0068,0.2688,0.2695,0.0007,0.2212,0.2183,-0.0029
+Emberwild THT (1.3.7)/Sprites/World/Floors/Starfall/STARFALL_STONE_BONE_SHARD_BASE_32_A.png,floors,32x32,716,24,716,24,24,gentle_pick,2.779,0.1277,0.1227,-0.005,0.258,0.2555,-0.0025
+Emberwild THT (1.3.7)/Sprites/World/Floors/Starfall/STARFALL_STONE_BROKEN_CRACKS_32_A.png,floors,32x32,614,19,614,19,24,gentle_pick,2.9707,0.1149,0.1038,-0.0111,0.2922,0.2889,-0.0034
+Emberwild THT (1.3.7)/Sprites/World/Floors/Starfall/STARFALL_STONE_CRACKED_DIAMOND_32_A.png,floors,32x32,634,17,634,17,24,gentle_pick,2.9889,0.1401,0.1402,0.0001,0.2179,0.215,-0.0029
+Emberwild THT (1.3.7)/Sprites/World/Floors/Starfall/STARFALL_VOID_BASE_A.png,floors,32x32,371,21,371,21,24,gentle_pick,2.3649,0.6204,0.625,0.0046,0.243,0.2415,-0.0015
+Emberwild THT (1.3.7)/Sprites/World/Floors/Starfall/STARFALL_VOID_BASE_B.png,floors,32x32,420,21,420,21,24,gentle_pick,2.4701,0.6193,0.6249,0.0056,0.2419,0.2399,-0.0021
+Emberwild THT (1.3.7)/Sprites/World/Floors/Starfall/STARFALL_VOID_BASE_C.png,floors,32x32,349,21,349,21,24,gentle_pick,2.4053,0.6217,0.6295,0.0078,0.2392,0.2375,-0.0017
+Emberwild THT (1.3.7)/Sprites/World/Floors/Starfall/STARFALL_VOID_BASE_D.png,floors,32x32,419,23,419,23,24,gentle_pick,2.4538,0.6191,0.6244,0.0053,0.2449,0.2427,-0.0022
+Emberwild THT (1.3.7)/Sprites/World/Floors/Starfall/STARFALL_VOID_BASE_E.png,floors,32x32,328,20,328,20,24,gentle_pick,2.292,0.6213,0.6286,0.0073,0.2337,0.2331,-0.0007
+Emberwild THT (1.3.7)/Sprites/World/Floors/Starfall/STARFALL_VOID_BASE_F.png,floors,32x32,370,22,370,22,24,gentle_pick,2.319,0.6167,0.6248,0.0082,0.2414,0.2398,-0.0016
+Emberwild THT (1.3.7)/Sprites/World/Floors/Starfall/STARFALL_VOID_BASE_G.png,floors,32x32,362,19,362,19,24,gentle_pick,2.4193,0.62,0.6273,0.0073,0.2381,0.2369,-0.0011
+Emberwild THT (1.3.7)/Sprites/World/Floors/Starfall/STARFALL_VOID_BASE_H.png,floors,32x32,365,22,365,22,24,gentle_pick,2.4102,0.6253,0.6272,0.0019,0.2464,0.2445,-0.0019
+Emberwild THT (1.3.7)/Sprites/World/Floors/Starfall/STARFALL_VOID_BASE_I.png,floors,32x32,177,14,177,14,24,gentle_pick,2.7184,0.5622,0.5681,0.0059,0.2641,0.2623,-0.0018
+Emberwild THT (1.3.7)/Sprites/World/Floors/Starfall/STARFALL_VOID_BASE_J.png,floors,32x32,186,13,186,13,24,gentle_pick,2.6559,0.5668,0.5679,0.0011,0.2629,0.261,-0.0019
+Emberwild THT (1.3.7)/Sprites/World/Floors/Starfall/STARFALL_VOID_DRAIN_GRATE_STAMP_64_A.png,floors,64x64,1316,19,1316,19,24,gentle_pick,3.3184,0.2319,0.2056,-0.0262,0.1673,0.1652,-0.0021
+Emberwild THT (1.3.7)/Sprites/World/Floors/Starfall/STONE_TO_VOID_EDGE_E.png,floors,32x32,396,24,396,24,24,gentle_pick,3.8773,0.2616,0.265,0.0034,0.3146,0.3125,-0.0021
+Emberwild THT (1.3.7)/Sprites/World/Floors/Starfall/STONE_TO_VOID_EDGE_N_A.png,floors,32x32,417,24,417,24,24,gentle_pick,4.0215,0.2605,0.2639,0.0034,0.3152,0.3127,-0.0025
+Emberwild THT (1.3.7)/Sprites/World/Floors/Starfall/STONE_TO_VOID_EDGE_N_B.png,floors,32x32,396,24,396,24,24,gentle_pick,3.8773,0.2616,0.265,0.0034,0.3146,0.3125,-0.0021
+Emberwild THT (1.3.7)/Sprites/World/Floors/Starfall/STONE_TO_VOID_EDGE_S.png,floors,32x32,417,24,417,24,24,gentle_pick,4.0215,0.2605,0.2639,0.0034,0.3152,0.3127,-0.0025
+Emberwild THT (1.3.7)/Sprites/World/Floors/Starfall/STONE_TO_VOID_EDGE_W.png,floors,32x32,417,24,417,24,24,gentle_pick,4.0215,0.2605,0.2639,0.0034,0.3152,0.3127,-0.0025
+Emberwild THT (1.3.7)/Sprites/World/Floors/Starfall/STONE_TO_VOID_OUTER_TURN_E_TO_N_A.png,floors,32x32,484,24,484,24,24,gentle_pick,3.7992,0.5088,0.5151,0.0063,0.2872,0.2857,-0.0016
+Emberwild THT (1.3.7)/Sprites/World/Floors/Starfall/STONE_TO_VOID_OUTER_TURN_E_TO_S_A.png,floors,32x32,484,24,484,24,24,gentle_pick,3.7992,0.5088,0.5151,0.0063,0.2872,0.2857,-0.0016
+Emberwild THT (1.3.7)/Sprites/World/Floors/Starfall/STONE_TO_VOID_OUTER_TURN_N_TO_E_A.png,floors,32x32,473,24,473,24,24,gentle_pick,3.8177,0.5082,0.5151,0.0069,0.2854,0.2845,-0.0009
+Emberwild THT (1.3.7)/Sprites/World/Floors/Starfall/STONE_TO_VOID_OUTER_TURN_N_TO_W_A.png,floors,32x32,484,24,484,24,24,gentle_pick,3.7992,0.5088,0.5151,0.0063,0.2872,0.2857,-0.0016
+Emberwild THT (1.3.7)/Sprites/World/Floors/Starfall/STONE_TO_VOID_OUTER_TURN_S_TO_E_A.png,floors,32x32,484,24,484,24,24,gentle_pick,3.7992,0.5088,0.5151,0.0063,0.2872,0.2857,-0.0016
+Emberwild THT (1.3.7)/Sprites/World/Floors/Starfall/STONE_TO_VOID_OUTER_TURN_S_TO_W_A.png,floors,32x32,471,24,471,24,24,gentle_pick,3.8226,0.5085,0.516,0.0075,0.2848,0.2838,-0.001
+Emberwild THT (1.3.7)/Sprites/World/Floors/Starfall/STONE_TO_VOID_OUTER_TURN_W_TO_N_A.png,floors,32x32,484,24,484,24,24,gentle_pick,3.7992,0.5088,0.5151,0.0063,0.2872,0.2857,-0.0016
+Emberwild THT (1.3.7)/Sprites/World/Floors/Starfall/STONE_TO_VOID_OUTER_TURN_W_TO_S_A.png,floors,32x32,457,24,457,24,24,gentle_pick,3.8115,0.5107,0.5155,0.0048,0.2888,0.2864,-0.0024
+Emberwild THT (1.3.7)/Sprites/World/Floors/Starfall/Starfall Bridge 001.png,floors,128x320,3375,24,3375,24,24,gentle_pick,4.0081,0.2589,0.2627,0.0039,0.2694,0.268,-0.0013
+Emberwild THT (1.3.7)/Sprites/World/Floors/Starfall/VOID_CHANNEL_VERTICAL_BETWEEN_STONE_BANKS.png,floors,32x32,655,24,655,24,24,gentle_pick,5.0316,0.3369,0.3448,0.0079,0.3511,0.349,-0.002
+Emberwild THT (1.3.7)/Sprites/World/Floors/Starfall/VOID_FLOOR_FINISHED_001_64X64.png,floors,64x64,456,23,456,23,24,gentle_pick,2.4352,0.6205,0.6261,0.0057,0.2412,0.2398,-0.0013
+Emberwild THT (1.3.7)/Sprites/World/Floors/Starfall/VOID_POCKET_INNER_CORNER_NE.png,floors,32x32,510,24,510,24,24,gentle_pick,3.4495,0.293,0.3024,0.0095,0.2837,0.2813,-0.0024
+Emberwild THT (1.3.7)/Sprites/World/Floors/Starfall/VOID_POCKET_INNER_CORNER_NW.png,floors,32x32,386,24,386,24,24,gentle_pick,3.3786,0.2737,0.2819,0.0083,0.293,0.2911,-0.0019
+Emberwild THT (1.3.7)/Sprites/World/Floors/Starfall/VOID_POCKET_INNER_CORNER_SE.png,floors,32x32,414,24,414,24,24,gentle_pick,3.3558,0.2618,0.2676,0.0058,0.2835,0.282,-0.0016
+Emberwild THT (1.3.7)/Sprites/World/Floors/Starfall/VOID_POCKET_INNER_CORNER_SW.png,floors,32x32,479,24,479,24,24,gentle_pick,3.4258,0.2622,0.2682,0.006,0.2944,0.2924,-0.002
+Emberwild THT (1.3.7)/Sprites/World/Floors/Starfall/VOID_POOL_FINISHED_FLOOR_001_64X64.png,floors,64x64,689,24,689,24,24,gentle_pick,3.5214,0.2724,0.2778,0.0054,0.289,0.2865,-0.0026
+Emberwild THT (1.3.7)/Sprites/World/Floors/Starfall/VOID_T_OR_CHANNEL_BANK_E.png,floors,32x32,720,24,720,24,24,gentle_pick,4.8779,0.422,0.4237,0.0016,0.3199,0.3179,-0.002
+Emberwild THT (1.3.7)/Sprites/World/Floors/Starfall/VOID_T_OR_CHANNEL_BANK_N.png,floors,32x32,720,24,720,24,24,gentle_pick,4.8779,0.422,0.4237,0.0016,0.3199,0.3179,-0.002
+Emberwild THT (1.3.7)/Sprites/World/Floors/Starfall/VOID_T_OR_CHANNEL_BANK_W.png,floors,32x32,720,24,720,24,24,gentle_pick,4.8779,0.422,0.4237,0.0016,0.3199,0.3179,-0.002
+Emberwild THT (1.3.7)/Sprites/World/Floors/Starfall/VOID_T_OR_CHANNEL_BANK_W_VARIANT.png,floors,32x32,720,24,720,24,24,gentle_pick,4.8779,0.422,0.4237,0.0016,0.3199,0.3179,-0.002
+Emberwild THT (1.3.7)/Sprites/World/Floors/Starfall/VOID_U_BAY_OPEN_E.png,floors,32x32,596,24,596,24,24,gentle_pick,4.5277,0.2478,0.256,0.0082,0.3324,0.3303,-0.002
+Emberwild THT (1.3.7)/Sprites/World/Floors/Starfall/VOID_U_BAY_OPEN_N.png,floors,32x32,596,24,596,24,24,gentle_pick,4.5277,0.2478,0.256,0.0082,0.3324,0.3303,-0.002
+Emberwild THT (1.3.7)/Sprites/World/Floors/Starfall/VOID_U_BAY_OPEN_S.png,floors,32x32,596,24,596,24,24,gentle_pick,4.5277,0.2478,0.256,0.0082,0.3324,0.3303,-0.002
+Emberwild THT (1.3.7)/Sprites/World/Floors/Starfall/VOID_U_BAY_OPEN_W.png,floors,32x32,596,24,596,24,24,gentle_pick,4.5277,0.2478,0.256,0.0082,0.3324,0.3303,-0.002
+Emberwild THT (1.3.7)/Sprites/World/Floors/Starfall/ea948f35-5db7-4a31-b089-556519fc45c4-1 copy.png.png,floors,32x33,220,23,220,23,24,gentle_pick,2.931,0.1835,0.1851,0.0015,0.3177,0.3162,-0.0014
+Emberwild THT (1.3.7)/Sprites/World/Floors/Starfall/ea948f35-5db7-4a31-b089-556519fc45c4-1.png.png,floors,320x320,2720,23,2720,23,24,gentle_pick,4.2979,0.2624,0.2655,0.0031,0.2682,0.2668,-0.0014
+Emberwild THT (1.3.7)/Sprites/World/Floors/Starfall/ea948f35-5db7-4a31-b089-556519fc45c4-10.png.png,floors,32x33,278,23,278,23,24,gentle_pick,3.5241,0.2447,0.2503,0.0056,0.3251,0.3232,-0.0019
+Emberwild THT (1.3.7)/Sprites/World/Floors/Starfall/ea948f35-5db7-4a31-b089-556519fc45c4-11.png (1).png,floors,32x33,278,23,278,23,24,gentle_pick,3.5241,0.2447,0.2503,0.0056,0.3251,0.3232,-0.0019
+Emberwild THT (1.3.7)/Sprites/World/Floors/Starfall/ea948f35-5db7-4a31-b089-556519fc45c4-12.png.png,floors,32x33,202,23,202,23,24,gentle_pick,2.6185,0.1608,0.1615,0.0007,0.3118,0.3104,-0.0015
+Emberwild THT (1.3.7)/Sprites/World/Floors/Starfall/ea948f35-5db7-4a31-b089-556519fc45c4-13.png.png,floors,32x33,354,23,354,23,24,gentle_pick,3.9466,0.2505,0.2553,0.0048,0.3403,0.3389,-0.0014
+Emberwild THT (1.3.7)/Sprites/World/Floors/Starfall/ea948f35-5db7-4a31-b089-556519fc45c4-15.png.png,floors,32x33,354,23,354,23,24,gentle_pick,3.9466,0.2505,0.2553,0.0048,0.3403,0.3389,-0.0014
+Emberwild THT (1.3.7)/Sprites/World/Floors/Starfall/ea948f35-5db7-4a31-b089-556519fc45c4-17.png.png,floors,32x33,346,24,346,24,24,gentle_pick,4.279,0.2604,0.2699,0.0094,0.3487,0.3471,-0.0016
+Emberwild THT (1.3.7)/Sprites/World/Floors/Starfall/ea948f35-5db7-4a31-b089-556519fc45c4-2.png.png,floors,32x33,277,23,277,23,24,gentle_pick,2.6862,0.2004,0.2044,0.004,0.291,0.2893,-0.0017
+Emberwild THT (1.3.7)/Sprites/World/Floors/Starfall/ea948f35-5db7-4a31-b089-556519fc45c4-21.png.png,floors,64x64,155,11,155,11,24,gentle_pick,2.5393,0.144,0.1415,-0.0025,0.3065,0.3037,-0.0027
+Emberwild THT (1.3.7)/Sprites/World/Floors/Starfall/ea948f35-5db7-4a31-b089-556519fc45c4-3.png.png,floors,32x33,313,23,313,23,24,gentle_pick,4.6582,0.379,0.393,0.0141,0.3122,0.3101,-0.0021
+Emberwild THT (1.3.7)/Sprites/World/Floors/Starfall/ea948f35-5db7-4a31-b089-556519fc45c4-4.png.png,floors,32x33,277,23,277,23,24,gentle_pick,2.6862,0.2004,0.2044,0.004,0.291,0.2893,-0.0017
+Emberwild THT (1.3.7)/Sprites/World/Floors/Starfall/ea948f35-5db7-4a31-b089-556519fc45c4-5.png.png,floors,32x33,313,23,313,23,24,gentle_pick,4.6582,0.379,0.393,0.0141,0.3122,0.3101,-0.0021
+Emberwild THT (1.3.7)/Sprites/World/Floors/Starfall/ea948f35-5db7-4a31-b089-556519fc45c4-6.png.png,floors,32x33,512,23,512,23,24,gentle_pick,4.9639,0.2695,0.2781,0.0086,0.337,0.335,-0.002
+Emberwild THT (1.3.7)/Sprites/World/Floors/Starfall/ea948f35-5db7-4a31-b089-556519fc45c4-7.png (1).png,floors,32x33,354,23,354,23,24,gentle_pick,3.9466,0.2505,0.2553,0.0048,0.3403,0.3389,-0.0014
+Emberwild THT (1.3.7)/Sprites/World/Floors/Starfall/ea948f35-5db7-4a31-b089-556519fc45c4-8.png.png,floors,32x33,202,23,202,23,24,gentle_pick,2.6185,0.1608,0.1615,0.0007,0.3118,0.3104,-0.0015
+Emberwild THT (1.3.7)/Sprites/World/Floors/Starfall/ea948f35-5db7-4a31-b089-556519fc45c4-9.png.png,floors,32x33,202,23,202,23,24,gentle_pick,2.6185,0.1608,0.1615,0.0007,0.3118,0.3104,-0.0015
+Emberwild THT (1.3.7)/Sprites/World/Floors/Stone/Large Stone Tiles 001.png,floors,64x64,752,12,752,12,24,gentle_pick,1.9167,0.1238,0.1201,-0.0037,0.1406,0.1377,-0.0029
+Emberwild THT (1.3.7)/Sprites/World/Floors/Stone/Small Stone Tile 001.png,floors,32x32,508,11,508,11,24,gentle_pick,2.5055,0.2481,0.231,-0.0171,0.1301,0.1276,-0.0024
+Emberwild THT (1.3.7)/Sprites/World/Floors/Stone/Stone Floor 001.png,floors,64x64,516,10,516,10,24,gentle_pick,1.8848,0.1398,0.142,0.0022,0.2358,0.2338,-0.002
+Emberwild THT (1.3.7)/Sprites/World/Floors/Wood/Wooden Plank 001.png,floors,64x64,1062,11,1062,11,24,gentle_pick,2.4593,0.2815,0.2761,-0.0054,0.1252,0.1227,-0.0025
+Emberwild THT (1.3.7)/Sprites/World/Floors/Wood/Wooden Plank 002.png,floors,64x64,1046,11,1046,11,24,gentle_pick,2.4268,0.2776,0.2584,-0.0192,0.1234,0.1205,-0.0029
+Emberwild THT (1.3.7)/Sprites/World/Floors/Wood/Wooden Plank 003.png,floors,64x64,1106,11,1106,11,24,gentle_pick,2.4603,0.2754,0.2745,-0.0009,0.1246,0.1224,-0.0022
+Emberwild THT (1.3.7)/Sprites/World/Floors/Wood/Wooden Plank 004.png,floors,64x64,1049,11,1049,11,24,gentle_pick,2.4434,0.2813,0.2764,-0.0048,0.1259,0.1234,-0.0025
+Emberwild THT (1.3.7)/Sprites/World/Portals/Abandoned Space Station Portal.png,portals,128x192,8492,35,8492,35,36,gentle_pick,5.9908,0.5467,0.5725,0.0259,0.3302,0.3271,-0.0031
+Emberwild THT (1.3.7)/Sprites/World/Portals/Candy Land Portal.png,portals,128x192,11529,63,11529,63,64,rescue_retry,6.7734,0.4769,0.4703,-0.0066,0.8344,0.8264,-0.008
+Emberwild THT (1.3.7)/Sprites/World/Portals/Davy Jones Locker Portal.png,portals,128x192,4093,23,4093,23,24,gentle_pick,4.8048,0.5401,0.5417,0.0016,0.148,0.145,-0.003
+Emberwild THT (1.3.7)/Sprites/World/Portals/Mysterious Portal.png,portals,128x192,5181,27,5181,27,28,gentle_pick,5.0696,0.4335,0.4473,0.0138,0.1877,0.1835,-0.0042
+Emberwild THT (1.3.7)/Sprites/World/Portals/Sewer Portal.png,portals,128x192,7973,23,7973,23,24,gentle_pick,5.7214,0.5711,0.5615,-0.0095,0.2389,0.2335,-0.0053
+Emberwild THT (1.3.7)/Sprites/World/Walls & Tops/Corners/Stone Wall Left End 001.png,walls,32x64,1098,23,1098,23,24,gentle_pick,2.9829,0.1401,0.0897,-0.0504,0.2304,0.2241,-0.0063
+Emberwild THT (1.3.7)/Sprites/World/Walls & Tops/Corners/Stone Wall Left End 002.png,walls,32x64,1101,23,1101,23,24,gentle_pick,3.0251,0.1402,0.0801,-0.0601,0.2288,0.2228,-0.006
+Emberwild THT (1.3.7)/Sprites/World/Walls & Tops/Corners/Stone Wall Right End 001.png,walls,32x64,1044,24,1044,24,24,gentle_pick,2.9219,0.147,0.1058,-0.0412,0.2306,0.2242,-0.0065
+Emberwild THT (1.3.7)/Sprites/World/Walls & Tops/Corners/Transitioning Obscure Pillar Left Corner.png,walls,32x64,1097,23,1097,23,24,gentle_pick,3.1776,0.1118,0.0813,-0.0305,0.2308,0.2271,-0.0037
+Emberwild THT (1.3.7)/Sprites/World/Walls & Tops/Corners/Transitioning Obscure Pillar Right Corner.png.png,walls,32x64,1097,23,1097,23,24,gentle_pick,3.1776,0.1118,0.0813,-0.0305,0.2308,0.2271,-0.0037
+Emberwild THT (1.3.7)/Sprites/World/Walls & Tops/Finished Wall Pieces/Finished Wall 001.png,walls,288x64,2018,23,2018,23,24,gentle_pick,3.1266,0.1144,0.07,-0.0443,0.2377,0.2313,-0.0064
+Emberwild THT (1.3.7)/Sprites/World/Walls & Tops/Finished Wall Pieces/Finished Wall 002 (Shortest Outside Wall).png,walls,288x64,2933,23,2933,23,24,gentle_pick,3.1051,0.097,0.0497,-0.0473,0.2364,0.2304,-0.0059
+Emberwild THT (1.3.7)/Sprites/World/Walls & Tops/Finished Wall Pieces/Finished Wall 003 (Longest Outside Wall).png,walls,416x64,2912,23,2912,23,24,gentle_pick,3.0966,0.1172,0.0618,-0.0554,0.2371,0.2301,-0.007
+Emberwild THT (1.3.7)/Sprites/World/Walls & Tops/Finished Wall Pieces/Finished Wall 004 (Shortest Inside Wall).png,walls,256x64,2325,23,2325,23,24,gentle_pick,3.1092,0.0906,0.0532,-0.0374,0.2341,0.2288,-0.0053
+Emberwild THT (1.3.7)/Sprites/World/Walls & Tops/Finished Wall Pieces/Finished Wall 005 (Longest Inside Wall).png,walls,384x64,2572,24,2572,24,24,gentle_pick,3.0675,0.0933,0.049,-0.0443,0.2363,0.229,-0.0072
+Emberwild THT (1.3.7)/Sprites/World/Walls & Tops/Misc. Walls/Broken Wall.png,walls,64x64,2057,24,2057,24,24,gentle_pick,3.0301,0.2451,0.2394,-0.0057,0.1676,0.1651,-0.0025
+Emberwild THT (1.3.7)/Sprites/World/Walls & Tops/Misc. Walls/Wall Panel 001.png,walls,64x64,2723,24,2723,24,24,gentle_pick,4.1834,0.2447,0.2328,-0.012,0.1976,0.1951,-0.0025
+Emberwild THT (1.3.7)/Sprites/World/Walls & Tops/Pillars/Pillar Wall 001.png,walls,32x64,759,19,759,19,24,gentle_pick,2.9386,0.1117,0.1029,-0.0088,0.221,0.2177,-0.0033
+Emberwild THT (1.3.7)/Sprites/World/Walls & Tops/Pillars/Pillar Wall 002.png,walls,32x64,789,20,789,20,24,gentle_pick,2.8457,0.1328,0.1373,0.0046,0.2103,0.2064,-0.0039
+Emberwild THT (1.3.7)/Sprites/World/Walls & Tops/Pillars/Tall Pillar Wall 001.png,walls,32x128,1928,24,1928,24,24,gentle_pick,2.9028,0.1004,0.0956,-0.0048,0.2309,0.2282,-0.0027
+Emberwild THT (1.3.7)/Sprites/World/Walls & Tops/Tops/Finished Top Pieces/Finished Stone Top 001.png,walls,288x32,515,15,515,15,24,gentle_pick,2.6773,0.0357,0.0394,0.0037,0.2796,0.278,-0.0016
+Emberwild THT (1.3.7)/Sprites/World/Walls & Tops/Tops/Finished Top Pieces/Finished Stone Top 002 (Short Side Top).png,walls,256x32,515,15,515,15,24,gentle_pick,2.6818,0.0359,0.0394,0.0035,0.2795,0.2778,-0.0016
+Emberwild THT (1.3.7)/Sprites/World/Walls & Tops/Tops/Finished Top Pieces/Finished Stone Top 003 (Long Side Top).png,walls,416x32,515,15,515,15,24,gentle_pick,2.6889,0.0356,0.0394,0.0038,0.2797,0.2781,-0.0017
+Emberwild THT (1.3.7)/Sprites/World/Walls & Tops/Tops/Stone/Pillar Cap 001 (32x32).png,walls,32x32,391,16,391,16,24,gentle_pick,2.6273,0.0355,0.0299,-0.0056,0.2753,0.272,-0.0033
+Emberwild THT (1.3.7)/Sprites/World/Walls & Tops/Tops/Stone/Stone Cap 001 (32x32).png,walls,32x32,360,11,360,11,24,gentle_pick,2.5394,0.0385,0.0304,-0.0081,0.2767,0.2731,-0.0036
+Emberwild THT (1.3.7)/Sprites/World/Walls & Tops/Tops/Stone/Stone Cap 002 (32x32).png,walls,32x32,369,13,369,13,24,gentle_pick,2.6357,0.034,0.0287,-0.0053,0.2807,0.2789,-0.0018
+Emberwild THT (1.3.7)/Sprites/World/Walls & Tops/Tops/Stone/Stone Cap 003 (32x32).png,walls,32x32,366,14,366,14,24,gentle_pick,2.7227,0.0346,0.0289,-0.0057,0.2814,0.2789,-0.0026
+Emberwild THT (1.3.7)/Sprites/World/Walls & Tops/Tops/Stone/Stone Cap Left End (64x64).png,walls,64x64,782,21,782,21,24,gentle_pick,2.7518,0.0367,0.0422,0.0056,0.2831,0.2817,-0.0013
+Emberwild THT (1.3.7)/Sprites/World/Walls & Tops/Tops/Stone/Stone Cap Right End (64x64).png,walls,64x64,703,19,703,19,24,gentle_pick,2.7633,0.0347,0.0405,0.0058,0.2816,0.2802,-0.0014
+Emberwild THT (1.3.7)/Sprites/World/Walls & Tops/Wall Faces/Stone Walls/Continuing Pieces/Long Stone Wall With Ends 001.png,walls,96x64,2037,24,2037,24,24,gentle_pick,2.9575,0.086,0.0685,-0.0175,0.2373,0.231,-0.0063
+Emberwild THT (1.3.7)/Sprites/World/Walls & Tops/Wall Faces/Stone Walls/Continuing Pieces/Stone Wall 001.png,walls,32x64,949,23,949,23,24,gentle_pick,2.7819,0.1135,0.0668,-0.0467,0.2378,0.2318,-0.006
+Emberwild THT (1.3.7)/Sprites/World/Walls & Tops/Wall Faces/Stone Walls/Continuing Pieces/Stone Wall 002.png,walls,32x64,1065,24,1065,24,24,gentle_pick,2.7944,0.1108,0.0631,-0.0477,0.2404,0.2335,-0.0069
+Emberwild THT (1.3.7)/Sprites/World/Walls & Tops/Wall Faces/Stone Walls/Continuing Pieces/Stone Wall 003.png,walls,32x64,1056,24,1056,24,24,gentle_pick,2.8206,0.1164,0.0745,-0.0419,0.2446,0.2381,-0.0064
+Emberwild THT (1.3.7)/Sprites/World/Walls & Tops/Wall Faces/Stone Walls/Continuing Pieces/Stone Wall 004.png,walls,32x64,1079,24,1079,24,24,gentle_pick,2.9111,0.0962,0.0749,-0.0213,0.2426,0.2365,-0.0061
+Emberwild THT (1.3.7)/Sprites/World/Walls & Tops/Wall Faces/Stone Walls/Continuing Pieces/Stone Wall 005.png,walls,32x64,1132,23,1132,23,24,gentle_pick,2.8275,0.0991,0.0688,-0.0303,0.2484,0.2429,-0.0055
+Emberwild THT (1.3.7)/Sprites/World/Walls & Tops/Wall Faces/Stone Walls/Continuing Pieces/Stone Wall 006.png,walls,32x64,1062,23,1062,23,24,gentle_pick,2.919,0.1153,0.0713,-0.044,0.2397,0.2329,-0.0068
+Emberwild THT (1.3.7)/Sprites/World/Walls & Tops/Wall Faces/Stone Walls/Continuing Pieces/Stone Wall Middle For Corners 001.png,walls,32x64,1195,22,1195,22,24,gentle_pick,3.0996,0.1346,0.1023,-0.0323,0.2416,0.2376,-0.004
+Emberwild THT (1.3.7)/Sprites/World/Water/Water 001.png,general,64x64,124,4,124,4,24,gentle_pick,0.7963,0.5631,0.5801,0.017,0.0779,0.0749,-0.0029
+Emberwild THT (1.3.7)/UI/Fonts Letters Numbers/Letters/A.png,fonts,20x24,254,33,254,33,36,rescue_retry,3.0828,0.6183,0.6103,-0.008,0.4629,0.4614,-0.0016
+Emberwild THT (1.3.7)/UI/Fonts Letters Numbers/Letters/B.png,fonts,18x22,229,19,229,19,20,best_score,3.4898,0.584,0.581,-0.003,0.5218,0.5193,-0.0025
+Emberwild THT (1.3.7)/UI/Fonts Letters Numbers/Letters/C.png,fonts,16x22,125,19,125,19,20,best_score,2.5015,0.5933,0.5953,0.002,0.4443,0.4433,-0.0011
+Emberwild THT (1.3.7)/UI/Fonts Letters Numbers/Letters/D.png,fonts,20x22,187,19,187,19,20,best_score,2.9134,0.5939,0.5908,-0.0031,0.5044,0.5026,-0.0018
+Emberwild THT (1.3.7)/UI/Fonts Letters Numbers/Letters/E.png,fonts,18x22,215,19,215,19,20,best_score,3.7286,0.5964,0.5893,-0.0071,0.487,0.4844,-0.0026
+Emberwild THT (1.3.7)/UI/Fonts Letters Numbers/Letters/F.png,fonts,18x22,140,19,140,19,20,best_score,3.0574,0.5845,0.5875,0.003,0.4995,0.4978,-0.0016
+Emberwild THT (1.3.7)/UI/Fonts Letters Numbers/Letters/G.png,fonts,20x24,197,33,197,33,36,rescue_retry,2.6378,0.6089,0.6094,0.0005,0.5041,0.502,-0.0021
+Emberwild THT (1.3.7)/UI/Fonts Letters Numbers/Letters/H.png,fonts,20x20,197,19,197,19,20,best_score,3.9195,0.59,0.5729,-0.0172,0.513,0.5108,-0.0021
+Emberwild THT (1.3.7)/UI/Fonts Letters Numbers/Letters/I.png,fonts,16x20,97,19,97,19,20,best_score,2.7591,0.5787,0.5874,0.0087,0.5381,0.5364,-0.0017
+Emberwild THT (1.3.7)/UI/Fonts Letters Numbers/Letters/J.png,fonts,18x24,109,19,109,19,20,best_score,3.7074,0.5712,0.58,0.0088,0.5164,0.5142,-0.0021
+Emberwild THT (1.3.7)/UI/Fonts Letters Numbers/Letters/K.png,fonts,20x22,162,19,162,19,20,best_score,2.8976,0.525,0.5151,-0.0099,0.5152,0.5129,-0.0023
+Emberwild THT (1.3.7)/UI/Fonts Letters Numbers/Letters/L.png,fonts,18x22,109,19,109,19,20,best_score,3.0186,0.4917,0.4967,0.005,0.4595,0.457,-0.0025
+Emberwild THT (1.3.7)/UI/Fonts Letters Numbers/Letters/M.png,fonts,22x20,127,19,127,19,20,best_score,3.695,0.5222,0.5279,0.0057,0.4777,0.4747,-0.003
+Emberwild THT (1.3.7)/UI/Fonts Letters Numbers/Letters/N.png,fonts,20x22,177,19,177,19,20,best_score,2.8447,0.566,0.5694,0.0034,0.5118,0.5091,-0.0027
+Emberwild THT (1.3.7)/UI/Fonts Letters Numbers/Letters/O.png,fonts,18x22,92,19,92,19,20,best_score,3.7309,0.6071,0.6,-0.0071,0.586,0.5841,-0.002
+Emberwild THT (1.3.7)/UI/Fonts Letters Numbers/Letters/P.png,fonts,18x22,174,34,174,34,36,rescue_retry,2.6679,0.5717,0.5912,0.0194,0.5391,0.5374,-0.0017
+Emberwild THT (1.3.7)/UI/Fonts Letters Numbers/Letters/Q.png,fonts,20x20,177,19,177,19,20,best_score,3.2099,0.5453,0.5213,-0.024,0.5202,0.5174,-0.0027
+Emberwild THT (1.3.7)/UI/Fonts Letters Numbers/Letters/R.png,fonts,20x22,232,19,232,19,20,best_score,3.6868,0.6191,0.6202,0.0011,0.5574,0.556,-0.0014
+Emberwild THT (1.3.7)/UI/Fonts Letters Numbers/Letters/S.png,fonts,18x22,143,19,143,19,20,gentle_pick,2.2998,0.6079,0.6103,0.0024,0.5239,0.523,-0.001
+Emberwild THT (1.3.7)/UI/Fonts Letters Numbers/Letters/T.png,fonts,18x22,71,19,71,19,20,gentle_pick,2.339,0.5865,0.5856,-0.0009,0.5396,0.5383,-0.0013
+Emberwild THT (1.3.7)/UI/Fonts Letters Numbers/Letters/U.png,fonts,22x20,122,31,122,31,36,rescue_retry,2.8552,0.6412,0.6268,-0.0144,0.5407,0.5394,-0.0012
+Emberwild THT (1.3.7)/UI/Fonts Letters Numbers/Letters/V.png,fonts,22x20,75,19,75,19,20,gentle_pick,2.1564,0.5999,0.6009,0.001,0.5484,0.5467,-0.0017
+Emberwild THT (1.3.7)/UI/Fonts Letters Numbers/Letters/W.png,fonts,24x20,80,15,80,15,16,gentle_pick,1.8164,0.6002,0.6016,0.0014,0.4952,0.4943,-0.0009
+Emberwild THT (1.3.7)/UI/Fonts Letters Numbers/Letters/X.png,fonts,20x20,45,15,45,15,16,gentle_pick,1.5926,0.5889,0.5911,0.0023,0.5277,0.527,-0.0008
+Emberwild THT (1.3.7)/UI/Fonts Letters Numbers/Letters/Y.png,fonts,20x20,51,15,51,15,16,gentle_pick,1.7059,0.78,0.7893,0.0093,0.5539,0.5522,-0.0016
+Emberwild THT (1.3.7)/UI/Fonts Letters Numbers/Letters/Z.png,fonts,20x20,176,19,176,19,20,gentle_pick,2.4638,0.5816,0.5793,-0.0023,0.546,0.5443,-0.0017
+Emberwild THT (1.3.7)/UI/Fonts Letters Numbers/Numbers/0.png,fonts,6x8,4,4,4,4,4,kept_lowcolor,0.0,0.8339,0.8339,0.0,0.2522,0.2522,0.0
+Emberwild THT (1.3.7)/UI/Fonts Letters Numbers/Numbers/1.png,fonts,4x8,4,4,4,4,4,kept_lowcolor,0.0,0.8735,0.8735,0.0,0.2084,0.2084,0.0
+Emberwild THT (1.3.7)/UI/Fonts Letters Numbers/Numbers/2.png,fonts,6x8,4,4,4,4,4,kept_lowcolor,0.0,0.8599,0.8599,0.0,0.2089,0.2089,0.0
+Emberwild THT (1.3.7)/UI/Fonts Letters Numbers/Numbers/3.png,fonts,6x8,2,2,2,2,2,kept_lowcolor,0.0,0.8907,0.8907,0.0,0.198,0.198,0.0
+Emberwild THT (1.3.7)/UI/Fonts Letters Numbers/Numbers/4.png,fonts,6x9,4,4,4,4,4,kept_lowcolor,0.0,0.8272,0.8272,0.0,0.2504,0.2504,0.0
+Emberwild THT (1.3.7)/UI/Fonts Letters Numbers/Numbers/5.png,fonts,6x8,3,3,3,3,3,kept_lowcolor,0.0,0.8631,0.8631,0.0,0.2189,0.2189,0.0
+Emberwild THT (1.3.7)/UI/Fonts Letters Numbers/Numbers/6.png,fonts,6x8,4,4,4,4,4,kept_lowcolor,0.0,0.8473,0.8473,0.0,0.2295,0.2295,0.0
+Emberwild THT (1.3.7)/UI/Fonts Letters Numbers/Numbers/7.png,fonts,6x8,2,2,2,2,2,kept_lowcolor,0.0,0.8907,0.8907,0.0,0.198,0.198,0.0
+Emberwild THT (1.3.7)/UI/Fonts Letters Numbers/Numbers/8.png,fonts,6x9,2,2,2,2,2,kept_lowcolor,0.0,0.8776,0.8776,0.0,0.2213,0.2213,0.0
+Emberwild THT (1.3.7)/UI/Fonts Letters Numbers/Numbers/9.png,fonts,6x9,2,2,2,2,2,kept_lowcolor,0.0,0.8751,0.8751,0.0,0.2258,0.2258,0.0
+Emberwild THT (1.3.7)/UI/Fonts Letters Numbers/Punctuation/Exclamation Mark.png,fonts,3x8,2,2,2,2,2,kept_lowcolor,0.0,0.9089,0.9089,0.0,0.1657,0.1657,0.0
+Emberwild THT (1.3.7)/UI/Fonts Letters Numbers/Punctuation/Period.png,fonts,3x3,2,2,2,2,2,kept_lowcolor,0.0,0.9514,0.9514,0.0,0.0902,0.0902,0.0
+Emberwild THT (1.3.7)/UI/Fonts Letters Numbers/Punctuation/Punctuation.png,fonts,3x6,2,2,2,2,2,kept_lowcolor,0.0,0.9514,0.9514,0.0,0.0902,0.0902,0.0
+Emberwild THT (1.3.7)/UI/Fonts Letters Numbers/Punctuation/Question Mark.png,fonts,6x9,2,2,2,2,2,kept_lowcolor,0.0,0.9016,0.9016,0.0,0.1786,0.1786,0.0
+Emberwild THT (1.3.7)/UI/HUD/Buttons/Arrows/Left/Page Arrow Left Normal 001.png,ui,52x52,755,15,755,15,16,gentle_pick,3.9891,0.5987,0.6045,0.0058,0.4443,0.4424,-0.0019
+Emberwild THT (1.3.7)/UI/HUD/Buttons/Arrows/Right/Page Arrow Right Normal 001.png,ui,52x52,755,15,755,15,16,gentle_pick,3.9891,0.5987,0.6045,0.0058,0.4443,0.4424,-0.0019
+Emberwild THT (1.3.7)/UI/HUD/Buttons/Arrows/Sprite Sheets/Page Arrow Left Hover Sheet 52px 3x4 001.png,ui_large,156x208,1166,23,1166,23,24,gentle_pick,4.2626,0.5701,0.5733,0.0032,0.4832,0.4815,-0.0017
+Emberwild THT (1.3.7)/UI/HUD/Buttons/Arrows/Sprite Sheets/Page Arrow Right Hover Sheet 52px 3x4 001.png,ui_large,156x208,1166,23,1166,23,24,gentle_pick,4.2626,0.5701,0.5733,0.0032,0.4832,0.4815,-0.0017
+Emberwild THT (1.3.7)/UI/HUD/Buttons/Slot Hover/HUD Slot Hover 52px 001.png,ui,96x96,355,15,355,15,16,gentle_pick,2.3485,0.189,0.1777,-0.0113,0.1822,0.18,-0.0021
+Emberwild THT (1.3.7)/UI/HUD/Buttons/Slot Selected/HUD Slot Selected 52px 001.png,ui,96x96,355,15,355,15,16,gentle_pick,2.2686,0.1215,0.1105,-0.0111,0.1994,0.1975,-0.0019
+Emberwild THT (1.3.7)/UI/HUD/Buttons/Slots/Empty Slots/Slot Empty 52px 001.png,ui,52x52,333,15,333,15,16,gentle_pick,2.509,0.1423,0.1294,-0.0129,0.1373,0.1348,-0.0025
+Emberwild THT (1.3.7)/UI/HUD/Buttons/Slots/Slot Hover/Slot Hover 52px 001.png,ui,52x52,355,15,355,15,16,gentle_pick,2.3365,0.1955,0.1852,-0.0103,0.1877,0.1856,-0.0021
+Emberwild THT (1.3.7)/UI/HUD/Buttons/Slots/Slot Select/Slot Selected 52px 001.png,ui,52x52,355,15,355,15,16,gentle_pick,2.2662,0.1196,0.1095,-0.0101,0.2071,0.2053,-0.0017
+Emberwild THT (1.3.7)/UI/HUD/Buttons/Tab Buttons/Book Tab Back 001.png,ui,64x96,889,15,889,15,16,gentle_pick,3.7279,0.6186,0.6222,0.0036,0.4697,0.4676,-0.0021
+Emberwild THT (1.3.7)/UI/HUD/Buttons/Tab Buttons/Book Tab Front 001.png,ui,64x96,696,15,696,15,16,gentle_pick,3.8727,0.6261,0.6297,0.0036,0.4316,0.4299,-0.0017
+Emberwild THT (1.3.7)/UI/HUD/Buttons/X Close Buttons/Close Hover/X Close Button Hover 001.png,ui,32x32,399,19,399,19,20,gentle_pick,4.2273,0.3111,0.3235,0.0125,0.2548,0.2525,-0.0024
+Emberwild THT (1.3.7)/UI/HUD/Buttons/X Close Buttons/Close Normal/X Close Button Normal 001.png,ui,32x32,354,22,354,22,24,best_score,2.7499,0.3272,0.36,0.0328,0.1946,0.1931,-0.0015
+Emberwild THT (1.3.7)/UI/HUD/Empty Slots/HUD Slot Empty 52px 001.png,ui,96x96,353,15,353,15,16,gentle_pick,2.4798,0.1378,0.125,-0.0127,0.1333,0.1311,-0.0022
+Emberwild THT (1.3.7)/UI/HUD/Frames/Inventory Window Frame 001.png,ui_large,238x372,5117,23,5117,23,24,gentle_pick,2.4249,0.0958,0.0538,-0.0419,0.1101,0.1065,-0.0035
+Emberwild THT (1.3.7)/UI/HUD/Frames/Loot Bag Window Frame 001.png,ui_large,256x154,3854,23,3854,23,24,gentle_pick,2.3969,0.1277,0.0849,-0.0427,0.1017,0.0986,-0.0031
+Emberwild THT (1.3.7)/UI/HUD/HP Bar/Player HP Bar Frame 001.png,ui,236x66,3681,15,3681,15,16,gentle_pick,4.3529,0.2212,0.1771,-0.0442,0.1551,0.1514,-0.0037
+Emberwild THT (1.3.7)/UI/HUD/Hotbar/Hotbar Six Slot Frame 001.png,ui,256x62,2611,19,2611,19,20,gentle_pick,3.1293,0.1235,0.1067,-0.0168,0.1228,0.1197,-0.0031
+Emberwild THT (1.3.7)/UI/Inventory/Inventory Frame/Inventory Window Frame 001.png,ui_large,238x372,5117,23,5117,23,24,gentle_pick,2.4249,0.0958,0.0538,-0.0419,0.1101,0.1065,-0.0035
+Emberwild THT (1.3.7)/UI/Loot Bag/Loot Bag Frame/Loot Bag Window Frame 001.png,ui_large,256x154,3854,23,3854,23,24,gentle_pick,2.3969,0.1277,0.0849,-0.0427,0.1017,0.0986,-0.0031
+Emberwild THT (1.3.7)/UI/Other UI Pieces/Arrow Down Large Normal 001.png,ui,20x20,212,28,212,28,28,best_score,2.13,0.2728,0.5869,0.314,0.1742,0.1711,-0.003
+Emberwild THT (1.3.7)/UI/Other UI Pieces/Arrow Down Large Pressed 001.png,ui,20x20,210,28,210,28,28,best_score,2.12,0.2741,0.5883,0.3143,0.1808,0.1778,-0.003
+Emberwild THT (1.3.7)/UI/Other UI Pieces/Arrow Down Small Hover 001.png,ui,8x8,14,14,14,14,14,kept_lowcolor,0.0,0.2371,0.2371,0.0,0.2044,0.2044,0.0
+Emberwild THT (1.3.7)/UI/Other UI Pieces/Arrow Down Small Normal 001.png,ui,8x8,15,15,15,15,15,kept_lowcolor,0.0,0.2235,0.2235,0.0,0.1925,0.1925,0.0
+Emberwild THT (1.3.7)/UI/Other UI Pieces/Arrow Down Small Pressed 001.png,ui,8x8,14,14,14,14,14,kept_lowcolor,0.0,0.2545,0.2545,0.0,0.2249,0.2249,0.0
+Emberwild THT (1.3.7)/UI/Other UI Pieces/Arrow Up Large Normal 001.png,ui,20x20,212,28,212,28,28,best_score,2.13,0.2728,0.5869,0.314,0.1742,0.1711,-0.003
+Emberwild THT (1.3.7)/UI/Other UI Pieces/Arrow Up Large Pressed 001.png,ui,20x20,210,28,210,28,28,best_score,2.12,0.2741,0.5883,0.3143,0.1808,0.1778,-0.003
+Emberwild THT (1.3.7)/UI/Other UI Pieces/Arrow Up Small Hover 001.png,ui,8x8,20,12,20,12,16,gentle_pick,1.2396,0.2569,0.2344,-0.0225,0.2411,0.2363,-0.0047
+Emberwild THT (1.3.7)/UI/Other UI Pieces/Arrow Up Small Normal 001.png,ui,8x8,21,11,21,11,16,gentle_pick,1.3177,0.2417,0.2175,-0.0242,0.2317,0.2268,-0.005
+Emberwild THT (1.3.7)/UI/Other UI Pieces/Arrow Up Small Pressed 001.png,ui,8x8,20,12,20,12,16,gentle_pick,1.1979,0.2743,0.2517,-0.0226,0.2616,0.257,-0.0046
+Emberwild THT (1.3.7)/UI/Other UI Pieces/Death Notice Button 001.png,ui,128x42,1224,63,1224,63,64,rescue_retry,3.0104,0.4244,0.532,0.1076,0.2065,0.2056,-0.0009
+Emberwild THT (1.3.7)/UI/Other UI Pieces/Discount Tag Icon 001.png,ui,32x48,530,63,530,63,64,rescue_retry,3.6711,0.213,0.3102,0.0972,0.1443,0.1416,-0.0027
+Emberwild THT (1.3.7)/UI/Other UI Pieces/Divider Line 050px 001.png,ui,50x8,45,10,45,10,16,gentle_pick,2.0259,0.3582,0.3169,-0.0413,0.1085,0.1058,-0.0027
+Emberwild THT (1.3.7)/UI/Other UI Pieces/Divider Line 100px 001.png,ui,100x8,99,11,99,11,16,gentle_pick,1.8573,0.3033,0.2625,-0.0408,0.0924,0.0902,-0.0022
+Emberwild THT (1.3.7)/UI/Other UI Pieces/Divider Line 150px 001.png,ui,150x8,105,11,105,11,16,gentle_pick,1.9752,0.2831,0.2308,-0.0523,0.0855,0.0825,-0.003
+Emberwild THT (1.3.7)/UI/Other UI Pieces/Divider Line 200px 001.png,ui,200x8,107,11,107,11,16,gentle_pick,1.8978,0.2725,0.229,-0.0435,0.0821,0.0794,-0.0027
+Emberwild THT (1.3.7)/UI/Other UI Pieces/Dropdown Arrow Button Hover 001.png,ui,12x12,79,16,79,16,16,gentle_pick,3.6319,0.144,0.0909,-0.0531,0.1875,0.1846,-0.0029
+Emberwild THT (1.3.7)/UI/Other UI Pieces/Dropdown Arrow Button Normal 001.png,ui,12x12,78,16,78,16,16,gentle_pick,3.6181,0.1427,0.0902,-0.0525,0.1743,0.1715,-0.0028
+Emberwild THT (1.3.7)/UI/Other UI Pieces/Dropdown Arrow Button Pressed 001.png,ui,12x12,73,13,73,13,16,gentle_pick,3.5301,0.1576,0.1052,-0.0524,0.1979,0.1952,-0.0027
+Emberwild THT (1.3.7)/UI/Other UI Pieces/Dropdown Frame Closed 001.png,ui,200x32,973,15,973,15,16,gentle_pick,3.0666,0.1474,0.1329,-0.0145,0.1421,0.1389,-0.0032
+Emberwild THT (1.3.7)/UI/Other UI Pieces/Dropdown Frame Open 001.png,ui,200x120,1461,15,1461,15,16,gentle_pick,3.115,0.09,0.0627,-0.0272,0.1133,0.1104,-0.0029
+Emberwild THT (1.3.7)/UI/Other UI Pieces/Grey Action Button Normal 001.png,ui,58x24,397,15,397,15,16,best_score,2.545,0.0973,0.1897,0.0924,0.157,0.1551,-0.0018
+Emberwild THT (1.3.7)/UI/Other UI Pieces/Grey Action Button Pressed 001.png,ui,58x24,443,16,443,16,16,best_score,2.8048,0.1008,0.189,0.0882,0.1747,0.1728,-0.0019
+Emberwild THT (1.3.7)/UI/Other UI Pieces/Information Panel Small 001.png,ui,122x46,529,13,529,13,16,gentle_pick,2.0091,0.0981,0.0717,-0.0264,0.0852,0.0825,-0.0027
+Emberwild THT (1.3.7)/UI/Other UI Pieces/Item Banner Frame 001.png,ui,142x64,1538,15,1538,15,16,gentle_pick,4.0026,0.301,0.2858,-0.0152,0.153,0.1485,-0.0046
+Emberwild THT (1.3.7)/UI/Other UI Pieces/Large Square Frame Ornate 001.png,ui_large,236x236,1988,23,1988,23,24,gentle_pick,2.6105,0.0688,0.0407,-0.0281,0.1038,0.0997,-0.004
+Emberwild THT (1.3.7)/UI/Other UI Pieces/Large Square Frame Plain 001.png,ui_large,236x236,1373,23,1373,23,24,gentle_pick,2.2385,0.0493,0.0163,-0.033,0.1007,0.0963,-0.0044
+Emberwild THT (1.3.7)/UI/Other UI Pieces/Large Square Frame Tall 001.png,ui_large,236x236,2271,23,2271,23,24,gentle_pick,2.4319,0.059,0.0309,-0.0281,0.1023,0.098,-0.0043
+Emberwild THT (1.3.7)/UI/Other UI Pieces/Legacy Scrollbar Arrows Rail 001.png,ui,12x136,611,31,611,31,32,best_score,4.5451,0.4003,0.2532,-0.147,0.1163,0.1131,-0.0031
+Emberwild THT (1.3.7)/UI/Other UI Pieces/Lock Icon Small 001.png,ui,12x14,65,15,65,15,16,gentle_pick,1.5296,0.0482,0.0479,-0.0003,0.2054,0.204,-0.0014
+Emberwild THT (1.3.7)/UI/Other UI Pieces/Medium Utility Frame 001.png,ui,184x106,2977,23,2977,23,24,gentle_pick,3.3069,0.173,0.1623,-0.0107,0.1485,0.1452,-0.0033
+Emberwild THT (1.3.7)/UI/Other UI Pieces/Quantity Amount Frame 001.png,ui,56x16,374,19,374,19,20,gentle_pick,4.4382,0.2036,0.2183,0.0148,0.1147,0.1122,-0.0025
+Emberwild THT (1.3.7)/UI/Other UI Pieces/Quantity Minus Button Hover 001.png,ui,12x12,62,9,62,9,16,gentle_pick,1.981,0.0954,0.0649,-0.0305,0.1792,0.1762,-0.003
+Emberwild THT (1.3.7)/UI/Other UI Pieces/Quantity Minus Button Normal 001.png,ui,12x12,62,9,62,9,16,gentle_pick,1.981,0.0835,0.053,-0.0305,0.1513,0.1483,-0.003
+Emberwild THT (1.3.7)/UI/Other UI Pieces/Quantity Minus Button Pressed 001.png,ui,12x12,61,8,61,8,16,gentle_pick,1.981,0.1101,0.0796,-0.0305,0.1869,0.1838,-0.003
+Emberwild THT (1.3.7)/UI/Other UI Pieces/Quantity Plus Button Hover 001.png,ui,12x12,46,7,46,7,16,gentle_pick,1.9,0.1183,0.0919,-0.0264,0.2207,0.218,-0.0027
+Emberwild THT (1.3.7)/UI/Other UI Pieces/Quantity Plus Button Normal 001.png,ui,12x12,46,7,46,7,16,gentle_pick,1.9,0.0984,0.072,-0.0264,0.1742,0.1715,-0.0027
+Emberwild THT (1.3.7)/UI/Other UI Pieces/Quantity Plus Button Pressed 001.png,ui,12x12,45,6,45,6,16,gentle_pick,1.9,0.133,0.1066,-0.0264,0.2283,0.2257,-0.0027
+Emberwild THT (1.3.7)/UI/Other UI Pieces/Quantity Total Frame 001.png,ui,56x20,194,15,194,15,16,gentle_pick,3.4827,0.1472,0.1367,-0.0105,0.168,0.1653,-0.0027
+Emberwild THT (1.3.7)/UI/Other UI Pieces/Recipe List Frame 001.png,ui,66x135,384,16,384,16,16,gentle_pick,2.0105,0.0976,0.069,-0.0286,0.1277,0.1247,-0.003
+Emberwild THT (1.3.7)/UI/Other UI Pieces/Recipe Row Frame 001.png,ui,148x32,369,15,369,15,16,gentle_pick,1.7547,0.187,0.1852,-0.0018,0.1073,0.1049,-0.0024
+Emberwild THT (1.3.7)/UI/Other UI Pieces/Red Action Button Normal 001.png,ui,56x24,475,18,475,18,20,best_score,1.9358,0.5618,0.7936,0.2318,0.2293,0.2276,-0.0017
+Emberwild THT (1.3.7)/UI/Other UI Pieces/Red Action Button Pressed 001.png,ui,56x24,450,24,450,24,24,best_score,2.2711,0.5481,0.7807,0.2327,0.2581,0.2562,-0.0018
+Emberwild THT (1.3.7)/UI/Other UI Pieces/Round Option Button Normal 001.png,ui,32x32,167,15,167,15,16,gentle_pick,4.1543,0.1908,0.1739,-0.017,0.1976,0.1942,-0.0034
+Emberwild THT (1.3.7)/UI/Other UI Pieces/Round Option Button Selected 001.png,ui,32x32,229,19,229,19,20,gentle_pick,4.4387,0.3224,0.3307,0.0083,0.2622,0.2593,-0.0029
+Emberwild THT (1.3.7)/UI/Other UI Pieces/Scrollbar Rail 100px 001.png,ui,16x100,481,27,481,27,28,best_score,3.2128,0.3053,0.3416,0.0363,0.1717,0.1688,-0.0029
+Emberwild THT (1.3.7)/UI/Other UI Pieces/Scrollbar Rail 150px 001.png,ui,16x150,519,27,519,27,28,best_score,3.0919,0.2946,0.3339,0.0394,0.1638,0.1612,-0.0026
+Emberwild THT (1.3.7)/UI/Other UI Pieces/Scrollbar Rail 200px 001.png,ui,16x200,588,27,588,27,28,best_score,3.0669,0.2857,0.3329,0.0471,0.1591,0.1569,-0.0023
+Emberwild THT (1.3.7)/UI/Other UI Pieces/Scrollbar Rail 250px 001.png,ui,16x250,587,27,587,27,28,best_score,3.0294,0.2872,0.329,0.0418,0.1569,0.1546,-0.0023
+Emberwild THT (1.3.7)/UI/Other UI Pieces/Scrollbar Thumb Small 001.png,ui,8x14,75,17,75,17,20,best_score,2.2798,0.3295,0.3723,0.0427,0.212,0.2089,-0.003
+Emberwild THT (1.3.7)/UI/Other UI Pieces/Scrollbar Thumb Tall 001.png,ui,20x70,489,19,489,19,20,gentle_pick,4.3057,0.2218,0.185,-0.0368,0.1757,0.172,-0.0037
+Emberwild THT (1.3.7)/UI/Other UI Pieces/Slot Locked Small 001.png,ui,32x32,271,26,271,26,28,best_score,2.6654,0.174,0.2274,0.0534,0.118,0.1161,-0.0018
+Emberwild THT (1.3.7)/UI/Other UI Pieces/Small Dropdown Frame Closed 001.png,ui,76x16,429,31,429,31,32,best_score,4.7467,0.0828,0.075,-0.0078,0.1037,0.1019,-0.0018
+Emberwild THT (1.3.7)/UI/Other UI Pieces/Tall Banner List Frame 001.png,ui,88x198,2223,15,2223,15,16,gentle_pick,4.4343,0.1882,0.1595,-0.0286,0.1427,0.137,-0.0057
+Emberwild THT (1.3.7)/UI/Other UI Pieces/Warning Notice Button Hover 001.png,ui,32x32,80,15,80,15,16,gentle_pick,2.0257,0.4475,0.4356,-0.012,0.3677,0.3652,-0.0025
+Emberwild THT (1.3.7)/UI/Other UI Pieces/Warning Notice Button Normal 001.png,ui,32x32,103,15,103,15,16,gentle_pick,3.9387,0.4542,0.4423,-0.0119,0.3049,0.3021,-0.0029
+Emberwild THT (1.3.7)/UI/Other UI Pieces/Warning Notice Button Pressed 001.png,ui,32x32,38,13,38,13,16,gentle_pick,0.799,0.4809,0.4824,0.0015,0.4525,0.4514,-0.001
+Emberwild THT (1.3.7)/UI/Quest Log/Quest Frame/NPC Quest Dialogue Frame 001.png,ui_large,332x500,15904,23,15904,23,24,gentle_pick,3.5983,0.5067,0.511,0.0043,0.6365,0.6351,-0.0014
+Emberwild THT (1.3.7)/UI/Spellbook/Ability Icons/Ability Icon General 001.png,ui,32x32,494,32,494,32,32,best_score,3.0462,0.6158,0.7951,0.1793,0.3043,0.3025,-0.0018
+Emberwild THT (1.3.7)/UI/Spellbook/Ability Icons/Ability Icon Special 001.png,ui,32x32,596,27,596,27,28,best_score,3.8763,0.7284,0.7622,0.0339,0.2698,0.2679,-0.0019
+Emberwild THT (1.3.7)/UI/Spellbook/Book Frame/Spellbook Window Frame 490x325 001.png,ui_large,490x325,17174,23,17174,23,24,gentle_pick,3.676,0.4813,0.485,0.0037,0.5905,0.5887,-0.0019
+Emberwild THT (1.3.7)/UI/Spellbook/Spell Slots/Spell Slot Empty 52px 001.png,ui,96x96,353,15,353,15,16,gentle_pick,2.4798,0.1378,0.125,-0.0127,0.1333,0.1311,-0.0022
+Emberwild THT (1.3.7)/UI/Spellbook/Tabs/Spellbook Tab Back 001.png,ui,64x96,889,15,889,15,16,gentle_pick,3.7279,0.6186,0.6222,0.0036,0.4697,0.4676,-0.0021
+Emberwild THT (1.3.7)/UI/Spellbook/Tabs/Spellbook Tab Front 001.png,ui,64x96,696,15,696,15,16,gentle_pick,3.8727,0.6261,0.6297,0.0036,0.4316,0.4299,-0.0017
+Emberwild THT (1.3.7)/Warpforge Games Logo.png,ui_large,1536x1024,6632,64,7106,1016,64,rescue_retry,12.1031,0.5825,0.5777,-0.0049,0.4248,0.409,-0.0158
